@@ -1,0 +1,96 @@
+{
+ "surah": 103,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "عصر",
+    "root": "عصر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "إنسن",
+    "root": "انس"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "خسر",
+    "root": "خسر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "EXP",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "صلحت",
+    "root": "صلح"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "تواص",
+    "root": "وصي"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "حق",
+    "root": "حقق"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "تواص",
+    "root": "وصي"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "صبر",
+    "root": "صبر"
+   }
+  ]
+ }
+}

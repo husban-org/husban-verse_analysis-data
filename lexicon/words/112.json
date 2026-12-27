@@ -1,0 +1,104 @@
+{
+ "surah": 112,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "أحد",
+    "root": "احد"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "صمد",
+    "root": "صمد"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "ولد",
+    "root": "ولد"
+   },
+   {
+    "i": 3,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "ولد",
+    "root": "ولد"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كفو",
+    "root": "كفا"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أحد",
+    "root": "احد"
+   }
+  ]
+ }
+}

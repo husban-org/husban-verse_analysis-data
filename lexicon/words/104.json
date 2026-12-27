@@ -1,0 +1,222 @@
+{
+ "surah": 104,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "ويل",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "همزة",
+    "root": "همز"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "لمزة",
+    "root": "لمز"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جمع",
+    "root": "جمع"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مال",
+    "root": "مول"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "عدد",
+    "root": "عدد"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "حسب",
+    "root": "حسب"
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مال",
+    "root": "مول"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "أخلد",
+    "root": "خلد"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "AVR",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "نبذ",
+    "root": "نبذ"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حطمة",
+    "root": "حطم"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أدرى",
+    "root": "دري"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حطمة",
+    "root": "حطم"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "نار",
+    "root": "نور"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "موقدة",
+    "root": "وقد"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "طلع",
+    "root": "طلع"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "فؤاد",
+    "root": "فاد"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مؤصدة",
+    "root": "وصد"
+   }
+  ],
+  "9": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "عمد",
+    "root": "عمد"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "ممددة",
+    "root": "مدد"
+   }
+  ]
+ }
+}

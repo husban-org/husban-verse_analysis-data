@@ -1,0 +1,11326 @@
+{
+ "surah": 16,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "استعجل",
+    "root": "عجل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "سبحن",
+    "root": "سبح"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "تعلى",
+    "root": "علو"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أشرك",
+    "root": "شرك"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "نزل",
+    "root": "نزل"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "روح",
+    "root": "روح"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 11,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "أنذر",
+    "root": "نذر"
+   },
+   {
+    "i": 13,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "إله",
+    "root": "اله"
+   },
+   {
+    "i": 16,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "اتقى",
+    "root": "وقي"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حق",
+    "root": "حقق"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "تعلى",
+    "root": "علو"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "أشرك",
+    "root": "شرك"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "إنسن",
+    "root": "انس"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نطفة",
+    "root": "نطف"
+   },
+   {
+    "i": 5,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "خصيم",
+    "root": "خصم"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "مبين",
+    "root": "بين"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "نعم",
+    "root": "نعم"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "دفء",
+    "root": "دفا"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "منفع",
+    "root": "نفع"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "أكل",
+    "root": "اكل"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "جمال",
+    "root": "جمل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حين",
+    "root": "حين"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "تريح",
+    "root": "روح"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "حين",
+    "root": "حين"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "تسرح",
+    "root": "سرح"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "حمل",
+    "root": "حمل"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "ثقلان",
+    "root": "ثقل"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "بلد",
+    "root": "بلد"
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "بلغ",
+    "root": "بلغ"
+   },
+   {
+    "i": 8,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "شق",
+    "root": "شقق"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 11,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "رءوف",
+    "root": "راف"
+   },
+   {
+    "i": 14,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "خيل",
+    "root": "خيل"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "بغال",
+    "root": "بغل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "حمار",
+    "root": "حمر"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "ركب",
+    "root": "ركب"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "زينة",
+    "root": "زين"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 7,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "9": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "قصد",
+    "root": "قصد"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "جائر",
+    "root": "جور"
+   },
+   {
+    "i": 7,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "أجمعين",
+    "root": "جمع"
+   }
+  ],
+  "10": [
+   {
+    "i": 1,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ماء",
+    "root": "موه"
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "شراب",
+    "root": "شرب"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "شجر",
+    "root": "شجر"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "تسيم",
+    "root": "سوم"
+   }
+  ],
+  "11": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أنبت",
+    "root": "نبت"
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "زرع",
+    "root": "زرع"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "زيتون",
+    "root": "زيت"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "نخيل",
+    "root": "نخل"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "عنب",
+    "root": "عنب"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "ثمرت",
+    "root": "ثمر"
+   },
+   {
+    "i": 11,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "يتفكر",
+    "root": "فكر"
+   }
+  ],
+  "12": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "سخر",
+    "root": "سخر"
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ليل",
+    "root": "ليل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نهار",
+    "root": "نهر"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "شمس",
+    "root": "شمس"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "قمر",
+    "root": "قمر"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "نجم",
+    "root": "نجم"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "مسخرت",
+    "root": "سخر"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 10,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "عقل",
+    "root": "عقل"
+   }
+  ],
+  "13": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "ذرأ",
+    "root": "ذرا"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "مختلف",
+    "root": "خلف"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "لون",
+    "root": "لون"
+   },
+   {
+    "i": 8,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "تذكر",
+    "root": "ذكر"
+   }
+  ],
+  "14": [
+   {
+    "i": 1,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "سخر",
+    "root": "سخر"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "بحر",
+    "root": "بحر"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "أكل",
+    "root": "اكل"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "لحم",
+    "root": "لحم"
+   },
+   {
+    "i": 8,
+    "pos": "ADJ",
+    "lemma": "طري",
+    "root": "طرو"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "استخرج",
+    "root": "خرج"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "حلية",
+    "root": "حلي"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "لبس",
+    "root": "لبس"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "فلك",
+    "root": "فلك"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "مواخر",
+    "root": "مخر"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "ابتغى",
+    "root": "بغي"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "فضل",
+    "root": "فضل"
+   },
+   {
+    "i": 20,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "شكر",
+    "root": "شكر"
+   }
+  ],
+  "15": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ألقى",
+    "root": "لقي"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "روسى",
+    "root": "رسو"
+   },
+   {
+    "i": 5,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "تميد",
+    "root": "ميد"
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "نهر",
+    "root": "نهر"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 10,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "اهتدى",
+    "root": "هدي"
+   }
+  ],
+  "16": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "علمت",
+    "root": "علم"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "نجم",
+    "root": "نجم"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "اهتدى",
+    "root": "هدي"
+   }
+  ],
+  "17": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "تذكر",
+    "root": "ذكر"
+   }
+  ],
+  "18": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "عد",
+    "root": "عدد"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أحصى",
+    "root": "حصي"
+   },
+   {
+    "i": 7,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "غفور",
+    "root": "غفر"
+   },
+   {
+    "i": 10,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "19": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "أسر",
+    "root": "سرر"
+   },
+   {
+    "i": 5,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أعلن",
+    "root": "علن"
+   }
+  ],
+  "20": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "دعا",
+    "root": "دعو"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "دون",
+    "root": "دون"
+   },
+   {
+    "i": 5,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 9,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   }
+  ],
+  "21": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "ميت",
+    "root": "موت"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "غير",
+    "root": "غير"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "حي",
+    "root": "حيي"
+   },
+   {
+    "i": 4,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "يشعر",
+    "root": "شعر"
+   },
+   {
+    "i": 6,
+    "pos": "INTG",
+    "lemma": "أيان",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "بعث",
+    "root": "بعث"
+   }
+  ],
+  "22": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "إله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "إله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "وحد",
+    "root": "وحد"
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "قلب",
+    "root": "قلب"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "منكرة",
+    "root": "نكر"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "مستكبر",
+    "root": "كبر"
+   }
+  ],
+  "23": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جرم",
+    "root": "جرم"
+   },
+   {
+    "i": 3,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "أسر",
+    "root": "سرر"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أعلن",
+    "root": "علن"
+   },
+   {
+    "i": 10,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "أحبب",
+    "root": "حبب"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "مستكبر",
+    "root": "كبر"
+   }
+  ],
+  "24": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "INTG",
+    "lemma": "ماذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "أسطير",
+    "root": "سطر"
+   },
+   {
+    "i": 9,
+    "pos": "ADJ",
+    "lemma": "أول",
+    "root": "اول"
+   }
+  ],
+  "25": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "حمل",
+    "root": "حمل"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "وزر",
+    "root": "وزر"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "كاملة",
+    "root": "كمل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "قيمة",
+    "root": "قوم"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "وزر",
+    "root": "وزر"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أضل",
+    "root": "ضلل"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "غير",
+    "root": "غير"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 12,
+    "pos": "INC",
+    "lemma": "ألا",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "ساء",
+    "root": "سوا"
+   },
+   {
+    "i": 14,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "يزر",
+    "root": "وزر"
+   }
+  ],
+  "26": [
+   {
+    "i": 1,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "مكر",
+    "root": "مكر"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "بنين",
+    "root": "بني"
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "قواعد",
+    "root": "قعد"
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "خر",
+    "root": "خرر"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "سقف",
+    "root": "سقف"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "فوق",
+    "root": "فوق"
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "حيث",
+    "root": "حيث"
+   },
+   {
+    "i": 20,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "يشعر",
+    "root": "شعر"
+   }
+  ],
+  "27": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "قيمة",
+    "root": "قوم"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "أخزي",
+    "root": "خزي"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 6,
+    "pos": "INTG",
+    "lemma": "أين",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "شريك",
+    "root": "شرك"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "شاق",
+    "root": "شقق"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 13,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "اتى",
+    "root": "اتي"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 16,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "خزى",
+    "root": "خزي"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 20,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "كفرون",
+    "root": "كفر"
+   }
+  ],
+  "28": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "توفى",
+    "root": "وفي"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ظالمى",
+    "root": "ظلم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "ألقى",
+    "root": "لقي"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "سلم",
+    "root": "سلم"
+   },
+   {
+    "i": 8,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 13,
+    "pos": "ANS",
+    "lemma": "بلى",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 16,
+    "pos": "ADJ",
+    "lemma": "عليم",
+    "root": "علم"
+   },
+   {
+    "i": 17,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 19,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   }
+  ],
+  "29": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "دخل",
+    "root": "دخل"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "باب",
+    "root": "بوب"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "جهنم",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "خلد",
+    "root": "خلد"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "بئس",
+    "root": "باس"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "مثوى",
+    "root": "ثوي"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "متكبر",
+    "root": "كبر"
+   }
+  ],
+  "30": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "اتقى",
+    "root": "وقي"
+   },
+   {
+    "i": 4,
+    "pos": "INTG",
+    "lemma": "ماذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "أحسن",
+    "root": "حسن"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "دنيا",
+    "root": "دنو"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "حسنة",
+    "root": "حسن"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "دار",
+    "root": "دور"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 17,
+    "pos": "ADJ",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "نعم",
+    "root": "نعم"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "دار",
+    "root": "دور"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "متقين",
+    "root": "وقي"
+   }
+  ],
+  "31": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "جنة",
+    "root": "جنن"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "عدن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "دخل",
+    "root": "دخل"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "جري",
+    "root": "جري"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "تحت",
+    "root": "تحت"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "نهر",
+    "root": "نهر"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 12,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "جزى",
+    "root": "جزي"
+   },
+   {
+    "i": 14,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "متقين",
+    "root": "وقي"
+   }
+  ],
+  "32": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "توفى",
+    "root": "وفي"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "طيب",
+    "root": "طيب"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "سلم",
+    "root": "سلم"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "دخل",
+    "root": "دخل"
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "جنة",
+    "root": "جنن"
+   },
+   {
+    "i": 10,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   }
+  ],
+  "33": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "هل",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "نظر",
+    "root": "نظر"
+   },
+   {
+    "i": 3,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 7,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 11,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "فعل",
+    "root": "فعل"
+   },
+   {
+    "i": 13,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 16,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   },
+   {
+    "i": 18,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 19,
+    "pos": "AMD",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 22,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   }
+  ],
+  "34": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أصاب",
+    "root": "صوب"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "سيات",
+    "root": "سوا"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "حاق",
+    "root": "حيق"
+   },
+   {
+    "i": 6,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 9,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "استهزئ",
+    "root": "هزا"
+   }
+  ],
+  "35": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "أشرك",
+    "root": "شرك"
+   },
+   {
+    "i": 4,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "دون",
+    "root": "دون"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 13,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "اباء",
+    "root": "ابو"
+   },
+   {
+    "i": 16,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "حرم",
+    "root": "حرم"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "دون",
+    "root": "دون"
+   },
+   {
+    "i": 20,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 22,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "V",
+    "lemma": "فعل",
+    "root": "فعل"
+   },
+   {
+    "i": 24,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 25,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 26,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 27,
+    "pos": "INTG",
+    "lemma": "هل",
+    "root": null
+   },
+   {
+    "i": 28,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 29,
+    "pos": "N",
+    "lemma": "رسول",
+    "root": "رسل"
+   },
+   {
+    "i": 30,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 31,
+    "pos": "N",
+    "lemma": "بلغ",
+    "root": "بلغ"
+   },
+   {
+    "i": 32,
+    "pos": "N",
+    "lemma": "مبين",
+    "root": "بين"
+   }
+  ],
+  "36": [
+   {
+    "i": 1,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "بعث",
+    "root": "بعث"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رسول",
+    "root": "رسل"
+   },
+   {
+    "i": 7,
+    "pos": "INT",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "اجتنب",
+    "root": "جنب"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "طغوت",
+    "root": "طغي"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 15,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "حق",
+    "root": "حقق"
+   },
+   {
+    "i": 19,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "ضللة",
+    "root": "ضلل"
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "سار",
+    "root": "سير"
+   },
+   {
+    "i": 22,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 24,
+    "pos": "V",
+    "lemma": "نظر",
+    "root": "نظر"
+   },
+   {
+    "i": 25,
+    "pos": "INTG",
+    "lemma": "كيف",
+    "root": "كيف"
+   },
+   {
+    "i": 26,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 27,
+    "pos": "N",
+    "lemma": "عقبة",
+    "root": "عقب"
+   },
+   {
+    "i": 28,
+    "pos": "N",
+    "lemma": "مكذبين",
+    "root": "كذب"
+   }
+  ],
+  "37": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "حرص",
+    "root": "حرص"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 5,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "أضل",
+    "root": "ضلل"
+   },
+   {
+    "i": 11,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "ناصر",
+    "root": "نصر"
+   }
+  ],
+  "38": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أقسم",
+    "root": "قسم"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "جهد",
+    "root": "جهد"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "بعث",
+    "root": "بعث"
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "مات",
+    "root": "موت"
+   },
+   {
+    "i": 10,
+    "pos": "ANS",
+    "lemma": "بلى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "وعد",
+    "root": "وعد"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "حق",
+    "root": "حقق"
+   },
+   {
+    "i": 14,
+    "pos": "ACC",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "أكثر",
+    "root": "كثر"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "ناس",
+    "root": "نوس"
+   },
+   {
+    "i": 17,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "39": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "اختلف",
+    "root": "خلف"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 7,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 9,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   }
+  ],
+  "40": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "قول",
+    "root": "قول"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 4,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "أراد",
+    "root": "رود"
+   },
+   {
+    "i": 6,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   }
+  ],
+  "41": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "هاجر",
+    "root": "هجر"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 7,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "بوأ",
+    "root": "بوا"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "دنيا",
+    "root": "دنو"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "حسنة",
+    "root": "حسن"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "أجر",
+    "root": "اجر"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 15,
+    "pos": "ADJ",
+    "lemma": "أكبر",
+    "root": "كبر"
+   },
+   {
+    "i": 16,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "42": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "توكل",
+    "root": "وكل"
+   }
+  ],
+  "43": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أرسل",
+    "root": "رسل"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 5,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رجال",
+    "root": "رجل"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "أوحى",
+    "root": "وحي"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "سأل",
+    "root": "سال"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "أهل",
+    "root": "اهل"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "ذكر",
+    "root": "ذكر"
+   },
+   {
+    "i": 12,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 14,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "44": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "بينة",
+    "root": "بين"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "زبر",
+    "root": "زبر"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ذكر",
+    "root": "ذكر"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "ناس",
+    "root": "نوس"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "نزل",
+    "root": "نزل"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "يتفكر",
+    "root": "فكر"
+   }
+  ],
+  "45": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أمن",
+    "root": "امن"
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "مكر",
+    "root": "مكر"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سيات",
+    "root": "سوا"
+   },
+   {
+    "i": 5,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "خسف",
+    "root": "خسف"
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 10,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "حيث",
+    "root": "حيث"
+   },
+   {
+    "i": 15,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "يشعر",
+    "root": "شعر"
+   }
+  ],
+  "46": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "تقلب",
+    "root": "قلب"
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "معجز",
+    "root": "عجز"
+   }
+  ],
+  "47": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "تخوف",
+    "root": "خوف"
+   },
+   {
+    "i": 5,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "رءوف",
+    "root": "راف"
+   },
+   {
+    "i": 8,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "48": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "يتفيؤا",
+    "root": "فيا"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "ظل",
+    "root": "ظلل"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "شمائل",
+    "root": "شمل"
+   },
+   {
+    "i": 14,
+    "pos": "ADJ",
+    "lemma": "ساجد",
+    "root": "سجد"
+   },
+   {
+    "i": 15,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 16,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "دخرون",
+    "root": "دخر"
+   }
+  ],
+  "49": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "سجد",
+    "root": "سجد"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "دابة",
+    "root": "دبب"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "استكبر",
+    "root": "كبر"
+   }
+  ],
+  "50": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "خاف",
+    "root": "خوف"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "فوق",
+    "root": "فوق"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "فعل",
+    "root": "فعل"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "أمر",
+    "root": "امر"
+   }
+  ],
+  "51": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "اتخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "إله",
+    "root": "اله"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "اثنين",
+    "root": "ثني"
+   },
+   {
+    "i": 7,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "إله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "ADJ",
+    "lemma": "وحد",
+    "root": "وحد"
+   },
+   {
+    "i": 11,
+    "pos": "PRON",
+    "lemma": "إيا",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "يرهب",
+    "root": "رهب"
+   }
+  ],
+  "52": [
+   {
+    "i": 1,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 6,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "دين",
+    "root": "دين"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "واصب",
+    "root": "وصب"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "غير",
+    "root": "غير"
+   },
+   {
+    "i": 10,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "اتقى",
+    "root": "وقي"
+   }
+  ],
+  "53": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "مس",
+    "root": "مسس"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "ضر",
+    "root": "ضرر"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "يجر",
+    "root": "جار"
+   }
+  ],
+  "54": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "كشف",
+    "root": "كشف"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ضر",
+    "root": "ضرر"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "فريق",
+    "root": "فرق"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "أشرك",
+    "root": "شرك"
+   }
+  ],
+  "55": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "اتى",
+    "root": "اتي"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "تمتع",
+    "root": "متع"
+   },
+   {
+    "i": 5,
+    "pos": "FUT",
+    "lemma": "سوف",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "56": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "نصيب",
+    "root": "نصب"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 8,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "سأل",
+    "root": "سال"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "افترى",
+    "root": "فري"
+   }
+  ],
+  "57": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "بنات",
+    "root": "بني"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سبحن",
+    "root": "سبح"
+   },
+   {
+    "i": 5,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "اشتهت",
+    "root": "شهو"
+   }
+  ],
+  "58": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "بشر",
+    "root": "بشر"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "أحد",
+    "root": "احد"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "أنثى",
+    "root": "انث"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "ظل",
+    "root": "ظلل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "وجه",
+    "root": "وجه"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "مسود",
+    "root": "سود"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "كظيم",
+    "root": "كظم"
+   }
+  ],
+  "59": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "توارت",
+    "root": "وري"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "بشر",
+    "root": "بشر"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أمسك",
+    "root": "مسك"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "هون",
+    "root": "هون"
+   },
+   {
+    "i": 12,
+    "pos": "CONJ",
+    "lemma": "أم",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "يدس",
+    "root": "دسس"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "تراب",
+    "root": "ترب"
+   },
+   {
+    "i": 16,
+    "pos": "INC",
+    "lemma": "ألا",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "ساء",
+    "root": "سوا"
+   },
+   {
+    "i": 18,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "V",
+    "lemma": "حكم",
+    "root": "حكم"
+   }
+  ],
+  "60": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أعلى",
+    "root": "علو"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "عزيز",
+    "root": "عزز"
+   },
+   {
+    "i": 12,
+    "pos": "ADJ",
+    "lemma": "حكيم",
+    "root": "حكم"
+   }
+  ],
+  "61": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "يؤاخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ناس",
+    "root": "نوس"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "ترك",
+    "root": "ترك"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "دابة",
+    "root": "دبب"
+   },
+   {
+    "i": 11,
+    "pos": "AMD",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "أخر",
+    "root": "اخر"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "أجل",
+    "root": "اجل"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "مسمى",
+    "root": "سمو"
+   },
+   {
+    "i": 16,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "جاء",
+    "root": "جيا"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "أجل",
+    "root": "اجل"
+   },
+   {
+    "i": 19,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "V",
+    "lemma": "يستأخر",
+    "root": "اخر"
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "ساعة",
+    "root": "سوع"
+   },
+   {
+    "i": 22,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "V",
+    "lemma": "يستقدم",
+    "root": "قدم"
+   }
+  ],
+  "62": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "كره",
+    "root": "كره"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "يصف",
+    "root": "وصف"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "لسان",
+    "root": "لسن"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 8,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "حسنى",
+    "root": "حسن"
+   },
+   {
+    "i": 11,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "جرم",
+    "root": "جرم"
+   },
+   {
+    "i": 13,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "نار",
+    "root": "نور"
+   },
+   {
+    "i": 16,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "مفرطون",
+    "root": "فرط"
+   }
+  ],
+  "63": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "أرسل",
+    "root": "رسل"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "زين",
+    "root": "زين"
+   },
+   {
+    "i": 9,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "PN",
+    "lemma": "شيطن",
+    "root": "شطن"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "ولى",
+    "root": "ولي"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 15,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 17,
+    "pos": "ADJ",
+    "lemma": "أليم",
+    "root": "الم"
+   }
+  ],
+  "64": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كتب",
+    "root": "كتب"
+   },
+   {
+    "i": 5,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "اختلف",
+    "root": "خلف"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "رحمة",
+    "root": "رحم"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   }
+  ],
+  "65": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أنزل",
+    "root": "نزل"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ماء",
+    "root": "موه"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أحيا",
+    "root": "حيي"
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 9,
+    "pos": "T",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "موت",
+    "root": "موت"
+   },
+   {
+    "i": 11,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "سمع",
+    "root": "سمع"
+   }
+  ],
+  "66": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نعم",
+    "root": "نعم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "عبرة",
+    "root": "عبر"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أسقي",
+    "root": "سقي"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "بطن",
+    "root": "بطن"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "فرث",
+    "root": "فرث"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "دم",
+    "root": "دمو"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "لبن",
+    "root": "لبن"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "خالص",
+    "root": "خلص"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "سائغ",
+    "root": "سوغ"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "شربين",
+    "root": "شرب"
+   }
+  ],
+  "67": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "ثمرت",
+    "root": "ثمر"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "نخيل",
+    "root": "نخل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "عنب",
+    "root": "عنب"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "اتخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "سكر",
+    "root": "سكر"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 9,
+    "pos": "ADJ",
+    "lemma": "حسن",
+    "root": "حسن"
+   },
+   {
+    "i": 10,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "عقل",
+    "root": "عقل"
+   }
+  ],
+  "68": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أوحى",
+    "root": "وحي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نحل",
+    "root": "نحل"
+   },
+   {
+    "i": 5,
+    "pos": "INT",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "اتخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "جبل",
+    "root": "جبل"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "بيت",
+    "root": "بيت"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "شجر",
+    "root": "شجر"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "يعرش",
+    "root": "عرش"
+   }
+  ],
+  "69": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أكل",
+    "root": "اكل"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ثمرت",
+    "root": "ثمر"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "سلك",
+    "root": "سلك"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "ذلل",
+    "root": "ذلل"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "خرج",
+    "root": "خرج"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "بطن",
+    "root": "بطن"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "شراب",
+    "root": "شرب"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "مختلف",
+    "root": "خلف"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "لون",
+    "root": "لون"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "شفاء",
+    "root": "شفي"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "ناس",
+    "root": "نوس"
+   },
+   {
+    "i": 19,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 23,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 24,
+    "pos": "V",
+    "lemma": "يتفكر",
+    "root": "فكر"
+   }
+  ],
+  "70": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 3,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "توفى",
+    "root": "وفي"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "رد",
+    "root": "ردد"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أرذل",
+    "root": "رذل"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "عمر",
+    "root": "عمر"
+   },
+   {
+    "i": 11,
+    "pos": "SUB",
+    "lemma": "كى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 14,
+    "pos": "T",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 17,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 19,
+    "pos": "ADJ",
+    "lemma": "عليم",
+    "root": "علم"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "قدير",
+    "root": "قدر"
+   }
+  ],
+  "71": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "فضل",
+    "root": "فضل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "بعض",
+    "root": "بعض"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "بعض",
+    "root": "بعض"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 8,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "فضل",
+    "root": "فضل"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "رادى",
+    "root": "ردد"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "ملكت",
+    "root": "ملك"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 17,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "سواء",
+    "root": "سوي"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 21,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 22,
+    "pos": "V",
+    "lemma": "جحد",
+    "root": "جحد"
+   }
+  ],
+  "72": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "زوج",
+    "root": "زوج"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "زوج",
+    "root": "زوج"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "بنى",
+    "root": "بني"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "حفدة",
+    "root": "حفد"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "طيبت",
+    "root": "طيب"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "بطل",
+    "root": "بطل"
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 19,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 20,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   }
+  ],
+  "73": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "دون",
+    "root": "دون"
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "ملكت",
+    "root": "ملك"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 14,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "استطاع",
+    "root": "طوع"
+   }
+  ],
+  "74": [
+   {
+    "i": 1,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "ضرب",
+    "root": "ضرب"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 5,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "75": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ضرب",
+    "root": "ضرب"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "مملوك",
+    "root": "ملك"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "قدر",
+    "root": "قدر"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 10,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 14,
+    "pos": "ADJ",
+    "lemma": "حسن",
+    "root": "حسن"
+   },
+   {
+    "i": 15,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "أنفق",
+    "root": "نفق"
+   },
+   {
+    "i": 17,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "سر",
+    "root": "سرر"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "جهر",
+    "root": "جهر"
+   },
+   {
+    "i": 20,
+    "pos": "INTG",
+    "lemma": "هل",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "استوى",
+    "root": "سوي"
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "حمد",
+    "root": "حمد"
+   },
+   {
+    "i": 23,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 24,
+    "pos": "RET",
+    "lemma": "بل",
+    "root": null
+   },
+   {
+    "i": 25,
+    "pos": "N",
+    "lemma": "أكثر",
+    "root": "كثر"
+   },
+   {
+    "i": 26,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 27,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "76": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ضرب",
+    "root": "ضرب"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "رجل",
+    "root": "رجل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أحد",
+    "root": "احد"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "أبكم",
+    "root": "بكم"
+   },
+   {
+    "i": 7,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "قدر",
+    "root": "قدر"
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 11,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "مولى",
+    "root": "ولي"
+   },
+   {
+    "i": 15,
+    "pos": "LOC",
+    "lemma": "أين",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "وجه",
+    "root": "وجه"
+   },
+   {
+    "i": 17,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 20,
+    "pos": "INTG",
+    "lemma": "هل",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "استوى",
+    "root": "سوي"
+   },
+   {
+    "i": 22,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 24,
+    "pos": "V",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 25,
+    "pos": "N",
+    "lemma": "عدل",
+    "root": "عدل"
+   },
+   {
+    "i": 26,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 27,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 28,
+    "pos": "N",
+    "lemma": "صرط",
+    "root": "صرط"
+   },
+   {
+    "i": 29,
+    "pos": "N",
+    "lemma": "مستقيم",
+    "root": "قوم"
+   }
+  ],
+  "77": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "غيب",
+    "root": "غيب"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "ساعة",
+    "root": "سوع"
+   },
+   {
+    "i": 8,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "لمح",
+    "root": "لمح"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "بصر",
+    "root": "بصر"
+   },
+   {
+    "i": 11,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "أقرب",
+    "root": "قرب"
+   },
+   {
+    "i": 14,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "قدير",
+    "root": "قدر"
+   }
+  ],
+  "78": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أخرج",
+    "root": "خرج"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "بطن",
+    "root": "بطن"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أم",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "سمع",
+    "root": "سمع"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "بصر",
+    "root": "بصر"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "فؤاد",
+    "root": "فاد"
+   },
+   {
+    "i": 14,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "شكر",
+    "root": "شكر"
+   }
+  ],
+  "79": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "طير",
+    "root": "طير"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "مسخرت",
+    "root": "سخر"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "جو",
+    "root": "جوو"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 9,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "أمسك",
+    "root": "مسك"
+   },
+   {
+    "i": 11,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 13,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   }
+  ],
+  "80": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "بيت",
+    "root": "بيت"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "سكن",
+    "root": "سكن"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "جلود",
+    "root": "جلد"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "نعم",
+    "root": "نعم"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "بيت",
+    "root": "بيت"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "استخف",
+    "root": "خفف"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "ظعن",
+    "root": "ظعن"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "إقامت",
+    "root": "قوم"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "أصواف",
+    "root": "صوف"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "أوبار",
+    "root": "وبر"
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "شعر",
+    "root": "شعر"
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "أثث",
+    "root": "اثث"
+   },
+   {
+    "i": 23,
+    "pos": "N",
+    "lemma": "متع",
+    "root": "متع"
+   },
+   {
+    "i": 24,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 25,
+    "pos": "N",
+    "lemma": "حين",
+    "root": "حين"
+   }
+  ],
+  "81": [
+   {
+    "i": 1,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ظل",
+    "root": "ظلل"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "جبل",
+    "root": "جبل"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "أكنن",
+    "root": "كنن"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 13,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "سربيل",
+    "root": "سربل"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "وقى",
+    "root": "وقي"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "حر",
+    "root": "حرر"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "سربيل",
+    "root": "سربل"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "وقى",
+    "root": "وقي"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "بأس",
+    "root": "باس"
+   },
+   {
+    "i": 20,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "V",
+    "lemma": "أتم",
+    "root": "تمم"
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 23,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 24,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 25,
+    "pos": "V",
+    "lemma": "أسلم",
+    "root": "سلم"
+   }
+  ],
+  "82": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "تولى",
+    "root": "ولي"
+   },
+   {
+    "i": 3,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "بلغ",
+    "root": "بلغ"
+   },
+   {
+    "i": 6,
+    "pos": "ADJ",
+    "lemma": "مبين",
+    "root": "بين"
+   }
+  ],
+  "83": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "عرف",
+    "root": "عرف"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "ينكر",
+    "root": "نكر"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "أكثر",
+    "root": "كثر"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "كفرون",
+    "root": "كفر"
+   }
+  ],
+  "84": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "بعث",
+    "root": "بعث"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "ADJ",
+    "lemma": "شهيد",
+    "root": "شهد"
+   },
+   {
+    "i": 7,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أذن",
+    "root": "اذن"
+   },
+   {
+    "i": 10,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 12,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "يستعتب",
+    "root": "عتب"
+   }
+  ],
+  "85": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "خفف",
+    "root": "خفف"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "ينظر",
+    "root": "نظر"
+   }
+  ],
+  "86": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "أشرك",
+    "root": "شرك"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "شريك",
+    "root": "شرك"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 8,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "شريك",
+    "root": "شرك"
+   },
+   {
+    "i": 10,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "دعا",
+    "root": "دعو"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "دون",
+    "root": "دون"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "ألقى",
+    "root": "لقي"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "قول",
+    "root": "قول"
+   },
+   {
+    "i": 18,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   }
+  ],
+  "87": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ألقى",
+    "root": "لقي"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "T",
+    "lemma": "يومئذ",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "سلم",
+    "root": "سلم"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "ضل",
+    "root": "ضلل"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "افترى",
+    "root": "فري"
+   }
+  ],
+  "88": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "صد",
+    "root": "صدد"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "زاد",
+    "root": "زيد"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "فوق",
+    "root": "فوق"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 11,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "أفسد",
+    "root": "فسد"
+   }
+  ],
+  "89": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "بعث",
+    "root": "بعث"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "ADJ",
+    "lemma": "شهيد",
+    "root": "شهد"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "جاء",
+    "root": "جيا"
+   },
+   {
+    "i": 11,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "شهيد",
+    "root": "شهد"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "نزل",
+    "root": "نزل"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "كتب",
+    "root": "كتب"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "تبين",
+    "root": "بين"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "شىء",
+    "root": "شيا"
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "رحمة",
+    "root": "رحم"
+   },
+   {
+    "i": 23,
+    "pos": "N",
+    "lemma": "بشرى",
+    "root": "بشر"
+   },
+   {
+    "i": 24,
+    "pos": "PN",
+    "lemma": "مسلم",
+    "root": "سلم"
+   }
+  ],
+  "90": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "أمر",
+    "root": "امر"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "عدل",
+    "root": "عدل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "إحسن",
+    "root": "حسن"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "إيتاء",
+    "root": "اتي"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "ذو",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "قربى",
+    "root": "قرب"
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "نهى",
+    "root": "نهي"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "فحشاء",
+    "root": "فحش"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "منكر",
+    "root": "نكر"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "بغي",
+    "root": "بغي"
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "وعظ",
+    "root": "وعظ"
+   },
+   {
+    "i": 15,
+    "pos": "ACC",
+    "lemma": "لعل",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "تذكر",
+    "root": "ذكر"
+   }
+  ],
+  "91": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أوفى",
+    "root": "وفي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "عهد",
+    "root": "عهد"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "عهد",
+    "root": "عهد"
+   },
+   {
+    "i": 6,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "نقضت",
+    "root": "نقض"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 9,
+    "pos": "T",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "توكيد",
+    "root": "وكد"
+   },
+   {
+    "i": 11,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 13,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "كفيل",
+    "root": "كفل"
+   },
+   {
+    "i": 16,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 19,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "V",
+    "lemma": "فعل",
+    "root": "فعل"
+   }
+  ],
+  "92": [
+   {
+    "i": 1,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "نقضت",
+    "root": "نقض"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "غزل",
+    "root": "غزل"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "قوة",
+    "root": "قوي"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "أنكث",
+    "root": "نكث"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "اتخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "دخل",
+    "root": "دخل"
+   },
+   {
+    "i": 13,
+    "pos": "LOC",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 14,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 17,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "أربى",
+    "root": "ربو"
+   },
+   {
+    "i": 19,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 21,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 22,
+    "pos": "V",
+    "lemma": "بلو",
+    "root": "بلو"
+   },
+   {
+    "i": 23,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 24,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 25,
+    "pos": "V",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 26,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 27,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 28,
+    "pos": "N",
+    "lemma": "قيمة",
+    "root": "قوم"
+   },
+   {
+    "i": 29,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 30,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 31,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 32,
+    "pos": "V",
+    "lemma": "اختلف",
+    "root": "خلف"
+   }
+  ],
+  "93": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "وحدة",
+    "root": "وحد"
+   },
+   {
+    "i": 7,
+    "pos": "AMD",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "أضل",
+    "root": "ضلل"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 12,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "شاء",
+    "root": "شيا"
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "سأل",
+    "root": "سال"
+   },
+   {
+    "i": 15,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   }
+  ],
+  "94": [
+   {
+    "i": 1,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "اتخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "يمين",
+    "root": "يمن"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "دخل",
+    "root": "دخل"
+   },
+   {
+    "i": 5,
+    "pos": "LOC",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "زلل",
+    "root": "زلل"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "قدم",
+    "root": "قدم"
+   },
+   {
+    "i": 8,
+    "pos": "T",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "ثبوت",
+    "root": "ثبت"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "ذاق",
+    "root": "ذوق"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 12,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "صد",
+    "root": "صدد"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 16,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 17,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 19,
+    "pos": "ADJ",
+    "lemma": "عظيم",
+    "root": "عظم"
+   }
+  ],
+  "95": [
+   {
+    "i": 1,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "اشترى",
+    "root": "شري"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عهد",
+    "root": "عهد"
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ثمن",
+    "root": "ثمن"
+   },
+   {
+    "i": 6,
+    "pos": "ADJ",
+    "lemma": "قليل",
+    "root": "قلل"
+   },
+   {
+    "i": 7,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "LOC",
+    "lemma": "عند",
+    "root": "عند"
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "96": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "LOC",
+    "lemma": "عند",
+    "root": "عند"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "نفد",
+    "root": "نفد"
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "LOC",
+    "lemma": "عند",
+    "root": "عند"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "باق",
+    "root": "بقي"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "جزى",
+    "root": "جزي"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "أجر",
+    "root": "اجر"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "أحسن",
+    "root": "حسن"
+   },
+   {
+    "i": 13,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   }
+  ],
+  "97": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "صلح",
+    "root": "صلح"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ذكر",
+    "root": "ذكر"
+   },
+   {
+    "i": 6,
+    "pos": "CONJ",
+    "lemma": "أو",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "أنثى",
+    "root": "انث"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "مؤمن",
+    "root": "امن"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "أحيا",
+    "root": "حيي"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "حيوة",
+    "root": "حيي"
+   },
+   {
+    "i": 12,
+    "pos": "ADJ",
+    "lemma": "طيبة",
+    "root": "طيب"
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "جزى",
+    "root": "جزي"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "أجر",
+    "root": "اجر"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "أحسن",
+    "root": "حسن"
+   },
+   {
+    "i": 16,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 18,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   }
+  ],
+  "98": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "قرأ",
+    "root": "قرا"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "قرءان",
+    "root": "قرا"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "استعذ",
+    "root": "عوذ"
+   },
+   {
+    "i": 5,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "شيطن",
+    "root": "شطن"
+   },
+   {
+    "i": 8,
+    "pos": "ADJ",
+    "lemma": "رجيم",
+    "root": "رجم"
+   }
+  ],
+  "99": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "ليس",
+    "root": "ليس"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "سلطن",
+    "root": "سلط"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "توكل",
+    "root": "وكل"
+   }
+  ],
+  "100": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "سلطن",
+    "root": "سلط"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "تولى",
+    "root": "ولي"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "مشرك",
+    "root": "شرك"
+   }
+  ],
+  "101": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "إذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "بدل",
+    "root": "بدل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "مكان",
+    "root": "كون"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "ADJ",
+    "lemma": "أعلم",
+    "root": "علم"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "نزل",
+    "root": "نزل"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 11,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "مفتر",
+    "root": "فري"
+   },
+   {
+    "i": 14,
+    "pos": "RET",
+    "lemma": "بل",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "أكثر",
+    "root": "كثر"
+   },
+   {
+    "i": 16,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "102": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "نزل",
+    "root": "نزل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "روح",
+    "root": "روح"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "قدس",
+    "root": "قدس"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "حق",
+    "root": "حقق"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "ثبت",
+    "root": "ثبت"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "بشرى",
+    "root": "بشر"
+   },
+   {
+    "i": 13,
+    "pos": "PN",
+    "lemma": "مسلم",
+    "root": "سلم"
+   }
+  ],
+  "103": [
+   {
+    "i": 1,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 3,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 5,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "بشر",
+    "root": "بشر"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "لسان",
+    "root": "لسن"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "يلحد",
+    "root": "لحد"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "أعجمى",
+    "root": "عجم"
+   },
+   {
+    "i": 13,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "لسان",
+    "root": "لسن"
+   },
+   {
+    "i": 15,
+    "pos": "ADJ",
+    "lemma": "عربي",
+    "root": "عرب"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "مبين",
+    "root": "بين"
+   }
+  ],
+  "104": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 12,
+    "pos": "ADJ",
+    "lemma": "أليم",
+    "root": "الم"
+   }
+  ],
+  "105": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "افترى",
+    "root": "فري"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "ءامن",
+    "root": "امن"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "ءاية",
+    "root": "ايي"
+   },
+   {
+    "i": 8,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 9,
+    "pos": "DEM",
+    "lemma": "أولئك",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   }
+  ],
+  "106": [
+   {
+    "i": 1,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 3,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "إيمن",
+    "root": "امن"
+   },
+   {
+    "i": 7,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أكره",
+    "root": "كره"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "قلب",
+    "root": "قلب"
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "مطمئن",
+    "root": "طمن"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "إيمن",
+    "root": "امن"
+   },
+   {
+    "i": 13,
+    "pos": "AMD",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "شرح",
+    "root": "شرح"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "صدر",
+    "root": "صدر"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "غضب",
+    "root": "غضب"
+   },
+   {
+    "i": 20,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 22,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 24,
+    "pos": "ADJ",
+    "lemma": "عظيم",
+    "root": "عظم"
+   }
+  ],
+  "107": [
+   {
+    "i": 1,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "استحب",
+    "root": "حبب"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حيوة",
+    "root": "حيي"
+   },
+   {
+    "i": 5,
+    "pos": "ADJ",
+    "lemma": "دنيا",
+    "root": "دنو"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 8,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "قوم",
+    "root": "قوم"
+   },
+   {
+    "i": 13,
+    "pos": "ADJ",
+    "lemma": "كفرون",
+    "root": "كفر"
+   }
+  ],
+  "108": [
+   {
+    "i": 1,
+    "pos": "DEM",
+    "lemma": "أولئك",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "طبع",
+    "root": "طبع"
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "قلب",
+    "root": "قلب"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "سمع",
+    "root": "سمع"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "بصر",
+    "root": "بصر"
+   },
+   {
+    "i": 9,
+    "pos": "DEM",
+    "lemma": "أولئك",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "غفل",
+    "root": "غفل"
+   }
+  ],
+  "109": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جرم",
+    "root": "جرم"
+   },
+   {
+    "i": 3,
+    "pos": "ACC",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 6,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "خسرين",
+    "root": "خسر"
+   }
+  ],
+  "110": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "هاجر",
+    "root": "هجر"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "فتن",
+    "root": "فتن"
+   },
+   {
+    "i": 10,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "جهد",
+    "root": "جهد"
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 13,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 15,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "غفور",
+    "root": "غفر"
+   },
+   {
+    "i": 18,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "111": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "جدل",
+    "root": "جدل"
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "وفى",
+    "root": "وفي"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 11,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 13,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   }
+  ],
+  "112": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ضرب",
+    "root": "ضرب"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "قرية",
+    "root": "قري"
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ءامنة",
+    "root": "امن"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "مطمئنة",
+    "root": "طمن"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "رغد",
+    "root": "رغد"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "مكان",
+    "root": "كون"
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 16,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "أذاق",
+    "root": "ذوق"
+   },
+   {
+    "i": 18,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "لباس",
+    "root": "لبس"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "جوع",
+    "root": "جوع"
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "خوف",
+    "root": "خوف"
+   },
+   {
+    "i": 22,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 23,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 24,
+    "pos": "V",
+    "lemma": "صنع",
+    "root": "صنع"
+   }
+  ],
+  "113": [
+   {
+    "i": 1,
+    "pos": "CERT",
+    "lemma": "قد",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جاء",
+    "root": "جيا"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "رسول",
+    "root": "رسل"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "أخذ",
+    "root": "اخذ"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 8,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "ظالم",
+    "root": "ظلم"
+   }
+  ],
+  "114": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "أكل",
+    "root": "اكل"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "رزق",
+    "root": "رزق"
+   },
+   {
+    "i": 4,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "حلل",
+    "root": "حلل"
+   },
+   {
+    "i": 6,
+    "pos": "ADJ",
+    "lemma": "طيب",
+    "root": "طيب"
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "شكر",
+    "root": "شكر"
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 9,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 10,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": "إيا",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   }
+  ],
+  "115": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "حرم",
+    "root": "حرم"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ميتة",
+    "root": "موت"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "دم",
+    "root": "دمو"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "لحم",
+    "root": "لحم"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "خنزير",
+    "root": "خنزر"
+   },
+   {
+    "i": 8,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "أهل",
+    "root": "هلل"
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "غير",
+    "root": "غير"
+   },
+   {
+    "i": 11,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 12,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "اضطر",
+    "root": "ضرر"
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "غير",
+    "root": "غير"
+   },
+   {
+    "i": 16,
+    "pos": "N",
+    "lemma": "باغ",
+    "root": "بغي"
+   },
+   {
+    "i": 17,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "عاد",
+    "root": "عدو"
+   },
+   {
+    "i": 19,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 20,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 21,
+    "pos": "ADJ",
+    "lemma": "غفور",
+    "root": "غفر"
+   },
+   {
+    "i": 22,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "116": [
+   {
+    "i": 1,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 3,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "يصف",
+    "root": "وصف"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "لسان",
+    "root": "لسن"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 7,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "حلل",
+    "root": "حلل"
+   },
+   {
+    "i": 9,
+    "pos": "DEM",
+    "lemma": "هذا",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "N",
+    "lemma": "حرام",
+    "root": "حرم"
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "افترى",
+    "root": "فري"
+   },
+   {
+    "i": 12,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 15,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 16,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "افترى",
+    "root": "فري"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 20,
+    "pos": "N",
+    "lemma": "كذب",
+    "root": "كذب"
+   },
+   {
+    "i": 21,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 22,
+    "pos": "V",
+    "lemma": "أفلح",
+    "root": "فلح"
+   }
+  ],
+  "117": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "متع",
+    "root": "متع"
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "قليل",
+    "root": "قلل"
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 5,
+    "pos": "ADJ",
+    "lemma": "أليم",
+    "root": "الم"
+   }
+  ],
+  "118": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "هاد",
+    "root": "هود"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "حرم",
+    "root": "حرم"
+   },
+   {
+    "i": 5,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "قص",
+    "root": "قصص"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "قبل",
+    "root": "قبل"
+   },
+   {
+    "i": 10,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   },
+   {
+    "i": 12,
+    "pos": "AMD",
+    "lemma": "لكن",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 14,
+    "pos": "N",
+    "lemma": "نفس",
+    "root": "نفس"
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "ظلم",
+    "root": "ظلم"
+   }
+  ],
+  "119": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "عمل",
+    "root": "عمل"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "سوء",
+    "root": "سوا"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "جهلة",
+    "root": "جهل"
+   },
+   {
+    "i": 8,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "تاب",
+    "root": "توب"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 12,
+    "pos": "DEM",
+    "lemma": "ذلك",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "V",
+    "lemma": "أصلح",
+    "root": "صلح"
+   },
+   {
+    "i": 14,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "N",
+    "lemma": "بعد",
+    "root": "بعد"
+   },
+   {
+    "i": 18,
+    "pos": "N",
+    "lemma": "غفور",
+    "root": "غفر"
+   },
+   {
+    "i": 19,
+    "pos": "ADJ",
+    "lemma": "رحيم",
+    "root": "رحم"
+   }
+  ],
+  "120": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "إبراهيم",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "أمة",
+    "root": "امم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "قانت",
+    "root": "قنت"
+   },
+   {
+    "i": 6,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "حنيف",
+    "root": "حنف"
+   },
+   {
+    "i": 8,
+    "pos": "NEG",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 10,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "مشرك",
+    "root": "شرك"
+   }
+  ],
+  "121": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "شاكر",
+    "root": "شكر"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "نعمة",
+    "root": "نعم"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "اجتبى",
+    "root": "جبي"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "هدى",
+    "root": "هدي"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "صرط",
+    "root": "صرط"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "مستقيم",
+    "root": "قوم"
+   }
+  ],
+  "122": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "اتى",
+    "root": "اتي"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "دنيا",
+    "root": "دنو"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حسنة",
+    "root": "حسن"
+   },
+   {
+    "i": 5,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "اخر",
+    "root": "اخر"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "صلح",
+    "root": "صلح"
+   }
+  ],
+  "123": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أوحى",
+    "root": "وحي"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "SUB",
+    "lemma": "أن",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "اتبع",
+    "root": "تبع"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ملة",
+    "root": "ملل"
+   },
+   {
+    "i": 7,
+    "pos": "PN",
+    "lemma": "إبراهيم",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "حنيف",
+    "root": "حنف"
+   },
+   {
+    "i": 9,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "مشرك",
+    "root": "شرك"
+   }
+  ],
+  "124": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "جعل",
+    "root": "جعل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "سبت",
+    "root": "سبت"
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "اختلف",
+    "root": "خلف"
+   },
+   {
+    "i": 7,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "حكم",
+    "root": "حكم"
+   },
+   {
+    "i": 11,
+    "pos": "LOC",
+    "lemma": "بين",
+    "root": "بين"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "قيمة",
+    "root": "قوم"
+   },
+   {
+    "i": 14,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 16,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "اختلف",
+    "root": "خلف"
+   }
+  ],
+  "125": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "دعا",
+    "root": "دعو"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "حكمة",
+    "root": "حكم"
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "موعظة",
+    "root": "وعظ"
+   },
+   {
+    "i": 7,
+    "pos": "N",
+    "lemma": "حسنة",
+    "root": "حسن"
+   },
+   {
+    "i": 8,
+    "pos": "V",
+    "lemma": "جدل",
+    "root": "جدل"
+   },
+   {
+    "i": 9,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "أحسن",
+    "root": "حسن"
+   },
+   {
+    "i": 12,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 13,
+    "pos": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 14,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 15,
+    "pos": "N",
+    "lemma": "أعلم",
+    "root": "علم"
+   },
+   {
+    "i": 16,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 17,
+    "pos": "V",
+    "lemma": "ضل",
+    "root": "ضلل"
+   },
+   {
+    "i": 18,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 19,
+    "pos": "N",
+    "lemma": "سبيل",
+    "root": "سبل"
+   },
+   {
+    "i": 20,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 21,
+    "pos": "N",
+    "lemma": "أعلم",
+    "root": "علم"
+   },
+   {
+    "i": 22,
+    "pos": "N",
+    "lemma": "مهتدون",
+    "root": "هدي"
+   }
+  ],
+  "126": [
+   {
+    "i": 1,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "عاقب",
+    "root": "عقب"
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "عاقب",
+    "root": "عقب"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "مثل",
+    "root": "مثل"
+   },
+   {
+    "i": 5,
+    "pos": "REL",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "عاقب",
+    "root": "عقب"
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "COND",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "V",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 10,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 11,
+    "pos": "N",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "صابر",
+    "root": "صبر"
+   }
+  ],
+  "127": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 2,
+    "pos": "NEG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "صبر",
+    "root": "صبر"
+   },
+   {
+    "i": 4,
+    "pos": "RES",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 6,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "V",
+    "lemma": "يحزن",
+    "root": "حزن"
+   },
+   {
+    "i": 8,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 9,
+    "pos": "PRO",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 10,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 11,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 12,
+    "pos": "N",
+    "lemma": "ضيق",
+    "root": "ضيق"
+   },
+   {
+    "i": 13,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 14,
+    "pos": "V",
+    "lemma": "مكر",
+    "root": "مكر"
+   }
+  ],
+  "128": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "LOC",
+    "lemma": "مع",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "V",
+    "lemma": "اتقى",
+    "root": "وقي"
+   },
+   {
+    "i": 6,
+    "pos": "REL",
+    "lemma": "الذى",
+    "root": null
+   },
+   {
+    "i": 7,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 8,
+    "pos": "N",
+    "lemma": "محسن",
+    "root": "حسن"
+   }
+  ]
+ }
+}

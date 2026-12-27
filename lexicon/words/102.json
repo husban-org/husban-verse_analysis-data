@@ -1,0 +1,190 @@
+{
+ "surah": 102,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ألهى",
+    "root": "لهو"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "تكاثر",
+    "root": "كثر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "INC",
+    "lemma": "حتى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "زر",
+    "root": "زور"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مقابر",
+    "root": "قبر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "AVR",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "FUT",
+    "lemma": "سوف",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "AVR",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "FUT",
+    "lemma": "سوف",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "pos": "AVR",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "COND",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "يقين",
+    "root": "يقن"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جحيم",
+    "root": "جحم"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "رءا",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عين",
+    "root": "عين"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "يقين",
+    "root": "يقن"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "سأل",
+    "root": "سال"
+   },
+   {
+    "i": 3,
+    "pos": "T",
+    "lemma": "يومئذ",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "N",
+    "lemma": "نعيم",
+    "root": "نعم"
+   }
+  ]
+ }
+}

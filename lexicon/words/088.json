@@ -1,0 +1,610 @@
+{
+ "surah": 88,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "هل",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أتى",
+    "root": "اتي"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "حديث",
+    "root": "حدث"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "غشية",
+    "root": "غشو"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "وجه",
+    "root": "وجه"
+   },
+   {
+    "i": 2,
+    "pos": "T",
+    "lemma": "يومئذ",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "خاشع",
+    "root": "خشع"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "ADJ",
+    "lemma": "عاملة",
+    "root": "عمل"
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "ناصبة",
+    "root": "نصب"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "يصلى",
+    "root": "صلي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "نار",
+    "root": "نور"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "حامية",
+    "root": "حمي"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "سقى",
+    "root": "سقي"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عين",
+    "root": "عين"
+   },
+   {
+    "i": 4,
+    "pos": "ADJ",
+    "lemma": "ءانية",
+    "root": "اني"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ليس",
+    "root": "ليس"
+   },
+   {
+    "i": 2,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "طعام",
+    "root": "طعم"
+   },
+   {
+    "i": 4,
+    "pos": "EXP",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "ضريع",
+    "root": "ضرع"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "يسمن",
+    "root": "سمن"
+   },
+   {
+    "i": 3,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "أغنت",
+    "root": "غني"
+   },
+   {
+    "i": 5,
+    "pos": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 6,
+    "pos": "N",
+    "lemma": "جوع",
+    "root": "جوع"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "وجه",
+    "root": "وجه"
+   },
+   {
+    "i": 2,
+    "pos": "T",
+    "lemma": "يومئذ",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ناعمة",
+    "root": "نعم"
+   }
+  ],
+  "9": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "سعي",
+    "root": "سعي"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "راضية",
+    "root": "رضو"
+   }
+  ],
+  "10": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جنة",
+    "root": "جنن"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "عالية",
+    "root": "علو"
+   }
+  ],
+  "11": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "سمع",
+    "root": "سمع"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "لغية",
+    "root": "لغو"
+   }
+  ],
+  "12": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "عين",
+    "root": "عين"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "جارية",
+    "root": "جري"
+   }
+  ],
+  "13": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "سرر",
+    "root": "سرر"
+   },
+   {
+    "i": 3,
+    "pos": "ADJ",
+    "lemma": "مرفوعة",
+    "root": "رفع"
+   }
+  ],
+  "14": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "أكواب",
+    "root": "كوب"
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "موضوعة",
+    "root": "وضع"
+   }
+  ],
+  "15": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "نمارق",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "مصفوفة",
+    "root": "صفف"
+   }
+  ],
+  "16": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "زرابى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "مبثوثة",
+    "root": "بثث"
+   }
+  ],
+  "17": [
+   {
+    "i": 1,
+    "pos": "NEG",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "نظر",
+    "root": "نظر"
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "إبل",
+    "root": "ابل"
+   },
+   {
+    "i": 5,
+    "pos": "INTG",
+    "lemma": "كيف",
+    "root": "كيف"
+   },
+   {
+    "i": 6,
+    "pos": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   }
+  ],
+  "18": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "سماء",
+    "root": "سمو"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "كيف",
+    "root": "كيف"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "رفع",
+    "root": "رفع"
+   }
+  ],
+  "19": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جبل",
+    "root": "جبل"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "كيف",
+    "root": "كيف"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "نصبت",
+    "root": "نصب"
+   }
+  ],
+  "20": [
+   {
+    "i": 1,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "أرض",
+    "root": "ارض"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "كيف",
+    "root": "كيف"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "سطحت",
+    "root": "سطح"
+   }
+  ],
+  "21": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ذكر",
+    "root": "ذكر"
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "مذكر",
+    "root": "ذكر"
+   }
+  ],
+  "22": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "ليس",
+    "root": "ليس"
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "مصيطر",
+    "root": "سطر"
+   }
+  ],
+  "23": [
+   {
+    "i": 1,
+    "pos": "EXP",
+    "lemma": "إلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "REL",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "تولى",
+    "root": "ولي"
+   },
+   {
+    "i": 4,
+    "pos": "V",
+    "lemma": "كفر",
+    "root": "كفر"
+   }
+  ],
+  "24": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "عذب",
+    "root": "عذب"
+   },
+   {
+    "i": 2,
+    "pos": "PN",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عذاب",
+    "root": "عذب"
+   },
+   {
+    "i": 4,
+    "pos": "ADJ",
+    "lemma": "أكبر",
+    "root": "كبر"
+   }
+  ],
+  "25": [
+   {
+    "i": 1,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "إلى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "إياب",
+    "root": "اوب"
+   }
+  ],
+  "26": [
+   {
+    "i": 1,
+    "pos": "CONJ",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "ACC",
+    "lemma": "إن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "P",
+    "lemma": "على",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "حساب",
+    "root": "حسب"
+   }
+  ]
+ }
+}

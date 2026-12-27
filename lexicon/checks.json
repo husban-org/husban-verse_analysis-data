@@ -1,0 +1,12 @@
+{
+ "words": 77429,
+ "with_lemma": 74122,
+ "unique_lemmas": 4341,
+ "skeleton_checked": 77429,
+ "skeleton_mismatch": [
+  "12:39:1",
+  "12:41:1",
+  "37:130:3"
+ ],
+ "note": "skeleton_mismatch lists words where the QAC spelling differs from the Husban spelling after removing diacritics. Word counts match in every ayah, so the position mapping holds."
+}

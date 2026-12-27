@@ -1,0 +1,244 @@
+{
+ "surah": 101,
+ "source": "qac-morphology-0.4",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "قارعة",
+    "root": "قرع"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "قارعة",
+    "root": "قرع"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أدرى",
+    "root": "دري"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "قارعة",
+    "root": "قرع"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "pos": "T",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "ناس",
+    "root": "نوس"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "فراش",
+    "root": "فرش"
+   },
+   {
+    "i": 5,
+    "pos": "ADJ",
+    "lemma": "مبثوث",
+    "root": "بثث"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "pos": "V",
+    "lemma": "كان",
+    "root": "كون"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "جبل",
+    "root": "جبل"
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عهن",
+    "root": "عهن"
+   },
+   {
+    "i": 4,
+    "pos": "ADJ",
+    "lemma": "منفوش",
+    "root": "نفش"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "pos": "EXL",
+    "lemma": "أما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "COND",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "ثقلت",
+    "root": "ثقل"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ميزان",
+    "root": "وزن"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "P",
+    "lemma": "فى",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "N",
+    "lemma": "عيشة",
+    "root": "عيش"
+   },
+   {
+    "i": 4,
+    "pos": "ADJ",
+    "lemma": "راضية",
+    "root": "رضو"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "pos": "EXL",
+    "lemma": "أما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "COND",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 3,
+    "pos": "V",
+    "lemma": "خفت",
+    "root": "خفف"
+   },
+   {
+    "i": 4,
+    "pos": "N",
+    "lemma": "ميزان",
+    "root": "وزن"
+   }
+  ],
+  "9": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "أم",
+    "root": "امم"
+   },
+   {
+    "i": 2,
+    "pos": "N",
+    "lemma": "هاوية",
+    "root": "هوي"
+   }
+  ],
+  "10": [
+   {
+    "i": 1,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "pos": "V",
+    "lemma": "أدرى",
+    "root": "دري"
+   },
+   {
+    "i": 3,
+    "pos": "INTG",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "pos": "PRON",
+    "lemma": null,
+    "root": null
+   }
+  ],
+  "11": [
+   {
+    "i": 1,
+    "pos": "N",
+    "lemma": "نار",
+    "root": "نور"
+   },
+   {
+    "i": 2,
+    "pos": "ADJ",
+    "lemma": "حامية",
+    "root": "حمي"
+   }
+  ]
+ }
+}
