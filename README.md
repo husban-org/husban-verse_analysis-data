@@ -33,10 +33,11 @@ python3 -I validate.py /path/to/husban-private   # canonical source মিলি
 
 ## মূল অ্যাপের সঙ্গে সংযোগ
 
-Husban app-এ "পূর্ণ বিশ্লেষণ" পেজ শুধু localhost বা একই Wi-Fi-র প্রাইভেট IP-তে দেখা যায়। Draft data `tools/build_tadabbur_preview.py` দিয়ে `tadabbur-preview/`-এ কপি হয়; ওই ফোল্ডার git-ignored। বিস্তারিত `MASTER_PROMPT.md`-এর ৮ ও ৯.৩ অংশে।
+Husban app-এ "পূর্ণ বিশ্লেষণ" পেজ ready আয়াতে সব host-এ দেখা যায়। এই data `tools/build_tadabbur_preview.py` দিয়ে app repo-র `tadabbur/` ফোল্ডারে কপি হয় এবং সেখান থেকে commit হয়। বিস্তারিত `MASTER_PROMPT.md`-এর ৮ ও ৯.৩ অংশে।
 
 ## Publication
 
 - Quran-only religious evidence। হাদিস, তাফসির, বাহ্যিক শানে নুযুল, ধর্মীয় ব্যক্তির মতামত ব্যবহার হয় না।
 - `editorial_draft` থেকে কোনো status স্বয়ংক্রিয়ভাবে বদলায় না। মানুষের review ও অনুমোদন আলাদা রেকর্ডে হবে।
-- কোনো push বা live deploy অনুমতি ছাড়া হবে না।
+- সূরা ফাতিহা ২৭ ডিসেম্বর ২০২৬-এ মালিকের নির্দেশে live অ্যাপে প্রকাশের জন্য প্রস্তুত। তবে lexicon এখনো unverified, এবং `status` ফিল্ড `editorial_draft`-ই থাকে।
+- পরবর্তী প্রতিটি push বা live deploy-এর জন্য আলাদা অনুমতি নিতে হবে।

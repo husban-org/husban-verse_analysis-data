@@ -24,7 +24,7 @@
 | Structural validation | `validate.py` পাস |
 | Source validation | `validate.py <husban-private>` পাস। ১:৭-এর শব্দার্থ অ্যাপের canonical অনুযায়ী ঠিক করা হয়েছে (অংশ ১৪, ১ নম্বর) |
 | Approval | কোনো কনটেন্ট অনুমোদিত নয়। সব review flag `false` বা `review_required: true` |
-| Publication | কিছুই public নয়। অ্যাপে শুধু localhost বা একই Wi-Fi-র প্রাইভেট IP-তে প্রিভিউ চলে |
+| Publication | সূরা ফাতিহা (১:১–১:৭) ২৭ ডিসেম্বর ২০২৬-এ মালিকের নির্দেশে live অ্যাপে প্রকাশের জন্য প্রস্তুত (অংশ ৯.৩, ১৩)। অ্যাপে দেখানো হয় শুধু `tadabbur/index.json`-এর ready আয়াতগুলো |
 | Git | data repo: `main` শাখায় ৫টি local commit, এখনো push হয়নি। App: `feature/full-analysis` শাখা, local commit, push হয়নি |
 
 ---
@@ -99,7 +99,7 @@
 
 - মূল Husban repo, Quran Reader, service worker (`sw.js`), live site বা production deployment, কোনোটাই প্রকল্প-মালিকের সুস্পষ্ট অনুমতি ছাড়া বদলাবেন না।
 - `stamp_assets.py` চালানো, `index.html`-এর `?v=` বা service worker-এর SHELL বদলানো অনুমতি সাপেক্ষ।
-- Draft data কোনো public বা production asset-এ যাবে না। UI-র গোপন রাখার ব্যবস্থাকে নিরাপত্তা সীমা ধরবেন না।
+- কোনো আয়াত অ্যাপে প্রকাশ হবে কেবল মালিকের স্পষ্ট নির্দেশে এবং ready হলে। প্রকাশিত ডেটা `tadabbur/` ফোল্ডারে (app repo), এই data repo-র সঙ্গে একই সংস্করণ। অপ্রস্তুত আয়াত কোনো ফাইলে থাকবে না।
 - Credential client-side বা কোনো কোডে রাখবেন না।
 
 ---
@@ -302,14 +302,13 @@ Status: `verified`, `unverified`, `disputed`। যাচাইকৃত গণ�
 | আরবি শব্দ (word-by-word) | Reader-এর মতো শব্দভিত্তিক দেখানো হবে |
 | শব্দে ক্লিক | সূরার ভেতরের শব্দ: Reader-এর word model খোলে। সূরার বাইরের শব্দ: কুরআনে খোঁজা হয়, পাওয়া গেলে word model। ধাতু বা না-পাওয়া শব্দ: Almaany |
 | বাংলার ভেতরে আরবি বাক্যাংশ | `dir="rtl"` span-এ, ক্রম ঠিক রাখতে |
-| Share | `navigator.share`, না থাকলে clipboard ও toast। URL: `origin + pathname + #/analysis/{সূরা}/{আয়াত}`। শুধু প্রিভিউ সক্রিয় থাকলে দেখা যায় |
+| Share | `navigator.share`, না থাকলে clipboard ও toast। URL: `origin + pathname + #/analysis/{সূরা}/{আয়াত}`। শুধু ready আয়াতে দেখা যায় |
 | Theme | Light ও dark; ডার্ক থিমে charcoal (`#111518` ইত্যাদি), নেভি নয় |
 
-### প্রিভিউ-এর শর্ত (feature flag)
+### প্রদর্শনের শর্ত
 
 পূর্ণ বিশ্লেষণ পেজ ও তার বোতাম দেখা যাবে যদি:
-- hostname `localhost`, `127.0.0.1`, অথবা প্রাইভেট IP (`10.x.x.x`, `192.168.x.x`, `172.16–31.x.x`) হয়; **অথবা**
-- `localStorage` key `husban.analysis.preview` = `1`।
+- প্রতিটি host-এ (ফ্ল্যাগ নেই)। তবে বোতাম আসে শুধু `tadabbur/index.json`-এর `ready` তালিকার আয়াতে। অপ্রস্তুত আয়াতে পেজে "এখনো প্রস্তুত নয়" দেখায় এবং শেয়ার বোতাম থাকে না।
 
 সর্বজনীন ঠিকানা বা ডোমেইনে কখনো দেখা যাবে না। এটি নিরাপত্তা সীমা নয়; UI gate মাত্র (অংশ ২.৬)। Data না থাকলে কিছুই দেখানো হবে না।
 
@@ -353,7 +352,7 @@ Draft data অ্যাপে দেখাতে:
 cd /home/shaan/Projects/husban-private
 python3 -I tools/build_tadabbur_preview.py /tmp/opencode/husban-verse_analysis-data
 ```
-ফলাফল `tadabbur-preview/` (git-ignored)। `assets/` নয়, কারণ service worker `assets/` আগে cache করে। Preview data `cache: 'no-cache'` দিয়ে লোড হয়। Draft কোনোভাবে commit বা deploy হবে না।
+ফলাফল `tadabbur/` (app repo-তে commit হয়)। `assets/` নয়, কারণ service worker `assets/` আগে cache করে। অ্যাপ data `cache: 'no-cache'` দিয়ে লোড করে।
 
 ---
 
