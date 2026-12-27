@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.1.0",
+  "dataset_version": "0.1.3",
+  "language": "bn",
+  "name": "Husban Quran-Only Tadabbur — Extended Edition",
+  "status": "editorial_draft",
+  "source": {
+    "repository": "husban-org/husban-private",
+    "base_path": "quran/60d0194731042b0b/",
+    "canonical_numbering": "Husban: Al-Fatihah Basmala = 1:1; final verse includes both clauses",
+    "fatiha_arabic_blob_sha": "4bc4986fc51aeae719a54665656de8548c0a1987",
+    "fatiha_if_blob_sha": "d98f5b0eb935f2084b0a873305d6128f79cc51f4",
+    "translation_id": "if",
+    "translation_label": "Islamic Foundation",
+    "quran_source_url": "https://husban.org/",
+    "linguistic_sources": [
+      "https://corpus.quran.com/qurandictionary.jsp?root=dyn",
+      "https://corpus.quran.com/qurandictionary.jsp?root=Ebd",
+      "https://corpus.quran.com/qurandictionary.jsp?root=hdy"
+    ],
+    "notes": "Primary 7 records re-read from repository; selected cross-reference excerpts copied from retrieved word arrays. All remaining references resolve in host Quran database. Editorial review required; no hadith/tafsir. No independently verified scientific result asserted. AI editorial audit v0.1.3: 7/7 primary ayahs/translations checked against current Husban source, 30/30 selected spans verified against source word arrays and blob hashes, 43/43 research records reviewed for Quran-only policy and canonical reference integrity; one grammatical wording correction and one direct رَأْفَة citation added; all 30 stored evidence spans confirmed exact without changing their source text. Human scholarly approval remains required. Direct quotation from 57:27 checked against source blob d1fba24a822a23753b574fc645458ab76b3f33a0; context explicitly retained.",
+    "source_tree_sha": "b66510a370f1ec75258e11237516b0ff10c684be",
+    "reader_route_source_sha": "6de605924c559bc03bdadc94797f31a702ae7284"
+  },
+  "surahs": [
+    {
+      "id": 1,
+      "name_bn": "আল-ফাতিহা",
+      "ayah_count": 7,
+      "path": "data/surahs/001.json"
+    }
+  ],
+  "counts": {
+    "surahs": 1,
+    "ayahs": 7,
+    "module_slots": 56,
+    "research_records": 43,
+    "reverse_index_ayahs": 304,
+    "selected_evidence_spans": 30,
+    "approved_ayahs": 0
+  },
+  "reverse_index": "data/index/by-ayah.json",
+  "research_index": "data/index/research.json",
+  "publication_policy": "All records remain editorial_draft. AI editorial audit completed; human editorial approval required. Do not publish to Husban app until explicit user authorization.",
+  "presentation": {
+    "edition": "extended",
+    "reference_style": "inline",
+    "reader_url_template": "https://husban.org/#/quran/{surah}/{ayah}",
+    "range_navigation": "first_ayah",
+    "editorial_status": "editorial_reviewed_draft"
+  }
+}

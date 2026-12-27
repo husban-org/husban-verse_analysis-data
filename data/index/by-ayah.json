@@ -1,0 +1,4790 @@
+{
+  "1:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M08",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01",
+      "fatihah-01-r02",
+      "fatihah-01-r03",
+      "fatihah-01-r04",
+      "fatihah-01-r05",
+      "fatihah-03-r06",
+      "fatihah-05-r06"
+    ]
+  },
+  "1:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M08",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r01",
+      "fatihah-02-r02",
+      "fatihah-02-r03",
+      "fatihah-02-r04",
+      "fatihah-02-r05",
+      "fatihah-02-r06",
+      "fatihah-03-r06",
+      "fatihah-05-r06"
+    ]
+  },
+  "1:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M08",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r01",
+      "fatihah-03-r02",
+      "fatihah-03-r03",
+      "fatihah-03-r04",
+      "fatihah-03-r05",
+      "fatihah-03-r06",
+      "fatihah-04-r03",
+      "fatihah-05-r06"
+    ]
+  },
+  "1:4": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M08",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r06",
+      "fatihah-04-r01",
+      "fatihah-04-r02",
+      "fatihah-04-r03",
+      "fatihah-04-r04",
+      "fatihah-04-r05",
+      "fatihah-04-r06",
+      "fatihah-04-r07",
+      "fatihah-04-r08",
+      "fatihah-05-r06"
+    ]
+  },
+  "1:5": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M08",
+        "relation": "anchor"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r01",
+      "fatihah-05-r02",
+      "fatihah-05-r03",
+      "fatihah-05-r04",
+      "fatihah-05-r05",
+      "fatihah-05-r06"
+    ]
+  },
+  "1:6": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M05",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M08",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r03",
+      "fatihah-05-r06",
+      "fatihah-06-r01",
+      "fatihah-06-r02",
+      "fatihah-06-r03",
+      "fatihah-06-r04",
+      "fatihah-06-r05",
+      "fatihah-06-r06",
+      "fatihah-07-r05",
+      "fatihah-07-r06"
+    ]
+  },
+  "1:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M01",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "anchor"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M08",
+        "relation": "anchor"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r06",
+      "fatihah-07-r01",
+      "fatihah-07-r02",
+      "fatihah-07-r03",
+      "fatihah-07-r04",
+      "fatihah-07-r05",
+      "fatihah-07-r06"
+    ]
+  },
+  "2:1": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-07-r06"
+    ]
+  },
+  "2:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r01",
+      "fatihah-06-r06",
+      "fatihah-07-r06"
+    ]
+  },
+  "2:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r06",
+      "fatihah-07-r06"
+    ]
+  },
+  "2:4": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r06",
+      "fatihah-07-r06"
+    ]
+  },
+  "2:5": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r06",
+      "fatihah-07-r06"
+    ]
+  },
+  "2:6": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:9": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:10": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:11": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:12": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:13": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:14": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:16": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:17": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:18": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:20": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:21": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:37": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01",
+      "fatihah-01-r04",
+      "fatihah-03-r01",
+      "fatihah-03-r02"
+    ]
+  },
+  "2:44": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:45": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r02"
+    ]
+  },
+  "2:47": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r05"
+    ]
+  },
+  "2:152": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r01"
+    ]
+  },
+  "2:153": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r02",
+      "fatihah-05-r03"
+    ]
+  },
+  "2:155": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:157": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:163": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02"
+    ]
+  },
+  "2:172": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:183": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-06-r06"
+    ]
+  },
+  "2:185": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:188": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r06"
+    ]
+  },
+  "2:216": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:224": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:256": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "2:261": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "2:280": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "2:282": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-07-r03"
+    ]
+  },
+  "3:6": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "3:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M08",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r05"
+    ]
+  },
+  "3:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "3:26": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r06"
+    ]
+  },
+  "3:42": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r05"
+    ]
+  },
+  "3:74": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r03"
+    ]
+  },
+  "3:113": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r04"
+    ]
+  },
+  "3:114": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r04"
+    ]
+  },
+  "3:115": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r04"
+    ]
+  },
+  "3:133": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "3:134": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "3:135": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "3:159": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r05",
+      "fatihah-05-r02",
+      "fatihah-05-r04"
+    ]
+  },
+  "3:188": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "4:11": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "4:12": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "4:58": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r05",
+      "fatihah-04-r01"
+    ]
+  },
+  "4:69": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r01",
+      "fatihah-07-r02",
+      "fatihah-07-r05",
+      "fatihah-07-r06"
+    ]
+  },
+  "4:70": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r02"
+    ]
+  },
+  "4:93": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r03"
+    ]
+  },
+  "4:116": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "4:135": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "5:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r02",
+      "fatihah-05-r04"
+    ]
+  },
+  "5:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r04"
+    ]
+  },
+  "5:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "5:16": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r02"
+    ]
+  },
+  "5:60": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "5:77": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r03"
+    ]
+  },
+  "6:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r06"
+    ]
+  },
+  "6:12": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "6:151": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r03"
+    ]
+  },
+  "6:152": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r03"
+    ]
+  },
+  "6:153": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r02",
+      "fatihah-06-r03"
+    ]
+  },
+  "6:162": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r03",
+      "fatihah-05-r05"
+    ]
+  },
+  "6:164": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r05"
+    ]
+  },
+  "7:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-03-r02"
+    ]
+  },
+  "7:32": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "7:56": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r03",
+      "fatihah-03-r05"
+    ]
+  },
+  "7:156": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r02",
+      "fatihah-01-r03",
+      "fatihah-03-r04",
+      "fatihah-03-r05",
+      "fatihah-07-r01"
+    ]
+  },
+  "7:180": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "9:71": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r03",
+      "fatihah-03-r05"
+    ]
+  },
+  "9:119": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r02"
+    ]
+  },
+  "9:128": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01"
+    ]
+  },
+  "10:10": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r06"
+    ]
+  },
+  "10:12": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "10:35": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "10:44": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "10:57": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-03-r01"
+    ]
+  },
+  "10:107": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "11:41": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "11:90": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r02",
+      "fatihah-03-r04"
+    ]
+  },
+  "11:112": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r01"
+    ]
+  },
+  "12:47": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "12:48": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "12:49": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "12:74": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "12:75": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "12:76": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "12:86": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "13:27": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r04"
+    ]
+  },
+  "14:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r01"
+    ]
+  },
+  "14:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "14:39": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "14:41": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "14:42": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "15:49": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r02",
+      "fatihah-03-r03",
+      "fatihah-03-r06",
+      "fatihah-04-r03"
+    ]
+  },
+  "15:50": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r02",
+      "fatihah-03-r03",
+      "fatihah-03-r06",
+      "fatihah-04-r03"
+    ]
+  },
+  "16:16": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "16:18": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r01"
+    ]
+  },
+  "16:25": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "16:53": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r03",
+      "fatihah-07-r01"
+    ]
+  },
+  "16:89": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "16:106": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r03"
+    ]
+  },
+  "17:9": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "17:13": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r05"
+    ]
+  },
+  "17:14": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r02",
+      "fatihah-04-r05"
+    ]
+  },
+  "17:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "17:36": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "17:44": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r01"
+    ]
+  },
+  "17:54": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "17:79": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "17:110": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01"
+    ]
+  },
+  "18:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r06"
+    ]
+  },
+  "18:10": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "18:49": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r02",
+      "fatihah-04-r05"
+    ]
+  },
+  "18:95": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r04"
+    ]
+  },
+  "19:39": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "19:58": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r02"
+    ]
+  },
+  "19:96": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r04"
+    ]
+  },
+  "20:5": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "20:44": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-01-r05"
+    ]
+  },
+  "20:50": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "20:81": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r03"
+    ]
+  },
+  "20:82": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r03",
+      "fatihah-03-r02",
+      "fatihah-04-r08",
+      "fatihah-07-r05"
+    ]
+  },
+  "20:114": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "21:47": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r02",
+      "fatihah-04-r01",
+      "fatihah-04-r02",
+      "fatihah-04-r03"
+    ]
+  },
+  "21:73": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r02"
+    ]
+  },
+  "21:107": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r05"
+    ]
+  },
+  "22:37": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "23:118": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "24:22": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-03-r04"
+    ]
+  },
+  "25:70": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r03",
+      "fatihah-04-r08"
+    ]
+  },
+  "25:71": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r08"
+    ]
+  },
+  "25:74": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:9": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r03"
+    ]
+  },
+  "26:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02"
+    ]
+  },
+  "26:24": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02",
+      "fatihah-02-r05"
+    ]
+  },
+  "26:26": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:28": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:68": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-03-r03"
+    ]
+  },
+  "26:78": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:79": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:80": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:81": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:82": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "26:88": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r02",
+      "fatihah-04-r07"
+    ]
+  },
+  "26:89": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r02",
+      "fatihah-04-r07"
+    ]
+  },
+  "26:104": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-03-r03"
+    ]
+  },
+  "27:14": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "27:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "27:29": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "27:30": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "27:31": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "27:40": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r03",
+      "fatihah-02-r04",
+      "fatihah-07-r01"
+    ]
+  },
+  "28:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r04"
+    ]
+  },
+  "28:24": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M08",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "28:56": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r04",
+      "fatihah-06-r05"
+    ]
+  },
+  "28:73": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-03-r01"
+    ]
+  },
+  "28:76": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "28:77": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r03",
+      "fatihah-02-r04"
+    ]
+  },
+  "28:78": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "28:79": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "28:80": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "28:81": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "28:82": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r04"
+    ]
+  },
+  "29:45": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r05"
+    ]
+  },
+  "29:65": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "29:69": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r02",
+      "fatihah-06-r04"
+    ]
+  },
+  "30:21": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r01"
+    ]
+  },
+  "31:14": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "31:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "31:33": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "33:5": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "33:36": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r03"
+    ]
+  },
+  "34:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r06"
+    ]
+  },
+  "34:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "34:13": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r01"
+    ]
+  },
+  "35:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r06"
+    ]
+  },
+  "35:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "36:60": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r01",
+      "fatihah-06-r03"
+    ]
+  },
+  "36:61": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r01",
+      "fatihah-06-r03"
+    ]
+  },
+  "37:20": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "37:53": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "37:84": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r07"
+    ]
+  },
+  "37:182": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "38:26": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "38:28": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "38:44": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r01"
+    ]
+  },
+  "39:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-05-r01",
+      "fatihah-05-r03",
+      "fatihah-05-r05"
+    ]
+  },
+  "39:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "39:18": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "39:53": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-04-r08"
+    ]
+  },
+  "39:54": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r04",
+      "fatihah-04-r08"
+    ]
+  },
+  "39:75": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "40:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r05"
+    ]
+  },
+  "40:57": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "40:60": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r03"
+    ]
+  },
+  "41:30": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r01"
+    ]
+  },
+  "42:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:13": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "42:27": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:28": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M05",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r01"
+    ]
+  },
+  "42:29": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:40": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r02",
+      "fatihah-01-r05"
+    ]
+  },
+  "42:41": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:42": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:43": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "42:52": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r03",
+      "fatihah-06-r05"
+    ]
+  },
+  "42:53": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r03",
+      "fatihah-06-r05"
+    ]
+  },
+  "43:64": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02",
+      "fatihah-06-r03"
+    ]
+  },
+  "45:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r05"
+    ]
+  },
+  "46:13": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "46:30": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-06-r02"
+    ]
+  },
+  "47:17": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M01",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r05",
+      "fatihah-06-r01",
+      "fatihah-06-r04",
+      "fatihah-06-r06",
+      "fatihah-07-r05"
+    ]
+  },
+  "48:29": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "49:6": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "49:10": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "49:13": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "49:17": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-06-r06"
+    ]
+  },
+  "50:33": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r07"
+    ]
+  },
+  "51:56": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r01",
+      "fatihah-05-r05"
+    ]
+  },
+  "53:25": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "53:32": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r07"
+    ]
+  },
+  "53:39": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:2",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r03"
+    ]
+  },
+  "54:55": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "55:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01",
+      "fatihah-03-r01"
+    ]
+  },
+  "55:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-01-r01",
+      "fatihah-03-r01"
+    ]
+  },
+  "55:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "55:4": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "56:86": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "56:87": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "57:7": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r06"
+    ]
+  },
+  "57:9": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r04"
+    ]
+  },
+  "57:28": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "59:22": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "59:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "59:24": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "60:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-07-r04"
+    ]
+  },
+  "61:5": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "64:11": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r05",
+      "fatihah-06-r06"
+    ]
+  },
+  "65:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:5",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M06",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:5",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-05-r02"
+    ]
+  },
+  "67:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "67:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "68:35": {
+    "ayah_links": [
+      {
+        "ayah": "1:3",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:22": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:23": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "70:24": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "70:25": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "70:26": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-04-r04"
+    ]
+  },
+  "70:27": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "70:28": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "70:29": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:30": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:31": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:32": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:33": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:34": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "70:35": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "76:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:6",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:6",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-06-r02",
+      "fatihah-06-r04"
+    ]
+  },
+  "77:38": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "82:17": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-04-r02"
+    ]
+  },
+  "82:18": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-04-r02"
+    ]
+  },
+  "82:19": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M01",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-03-r06",
+      "fatihah-04-r01",
+      "fatihah-04-r02",
+      "fatihah-04-r06"
+    ]
+  },
+  "83:1": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:2": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:3": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:4": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:5": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:6": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "83:11": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "89:15": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "89:16": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "89:17": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "90:17": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:1",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "93:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:7",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "96:14": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M06",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "99:7": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M07",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-04-r02"
+    ]
+  },
+  "99:8": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M03",
+        "relation": "cited"
+      },
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r01",
+      "fatihah-04-r02"
+    ]
+  },
+  "107:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "107:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "107:3": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-04-r04"
+    ]
+  },
+  "109:6": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-04-r01"
+    ]
+  },
+  "112:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:1",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": []
+  },
+  "114:1": {
+    "ayah_links": [
+      {
+        "ayah": "1:2",
+        "module": "M04",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02"
+    ]
+  },
+  "114:2": {
+    "ayah_links": [
+      {
+        "ayah": "1:4",
+        "module": "M02",
+        "relation": "cited"
+      }
+    ],
+    "research_ids": [
+      "fatihah-02-r02"
+    ]
+  },
+  "114:3": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-02-r02"
+    ]
+  },
+  "57:27": {
+    "ayah_links": [],
+    "research_ids": [
+      "fatihah-03-r04"
+    ]
+  }
+}

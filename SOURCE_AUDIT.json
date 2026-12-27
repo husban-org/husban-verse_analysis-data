@@ -1,0 +1,41 @@
+{
+  "source_repository": "husban-org/husban-private",
+  "source_tree_sha": "b66510a370f1ec75258e11237516b0ff10c684be",
+  "primary_ayah_arabic_and_translation_exact": 7,
+  "source_blob_hash_matches_for_selected_spans": 30,
+  "selected_span_exact_word_matches_after_v0_1_3_normalization": 30,
+  "reference_surahs_present": 71,
+  "arabic_surah_files": 114,
+  "if_surah_files": 114,
+  "canonical_reference_bounds": 6236,
+  "unique_reverse_index_ayah_keys": 304,
+  "research_records_reviewed": 43,
+  "research_records_quran_only_policy": 43,
+  "inline_reference_route": "https://husban.org/#/quran/{surah}/{ayah}",
+  "reader_route_source_blob_sha": "6de605924c559bc03bdadc94797f31a702ae7284",
+  "limitations": [
+    "AI editorial review is not human scholarly approval.",
+    "Canonical bounds and reference declarations are validated; every cross-reference's interpretive relevance still requires human review.",
+    "No live Husban application files, database, service worker or deployment were changed."
+  ],
+  "corrections_in_v0_1_3": [
+    "1:6 grammar terminology corrected to accusative/nasb direct object.",
+    "57:27 added as direct Quranic occurrence of رَأْفَةً وَرَحْمَةً.",
+    "1:6 selected Arabic evidence normalized to exact source spelling."
+  ],
+  "human_editorial_approval": "pending",
+  "github_repository_publication": "blocked_target_repository_not_created",
+  "live_husban_integration": "prepared_only_not_installed",
+  "additional_research_source_checks": {
+    "57:27": {
+      "source_blob_sha": "d1fba24a822a23753b574fc645458ab76b3f33a0",
+      "verified_text_contains": [
+        "رَأۡفَةٗ",
+        "وَرَحۡمَةٗ"
+      ],
+      "context": "followers of Jesus; both qualities mentioned in their hearts"
+    }
+  },
+  "content_blocks_screened_for_non_quran_religious_sources": 355,
+  "non_quran_religious_citations_found": 0
+}

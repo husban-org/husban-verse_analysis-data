@@ -1,0 +1,9 @@
+PASS: 7 ayahs, 56 module slots, 43 complete research records, 304 reverse-index keys, 30 evidence spans; 6236 canonical reference bounds.
+PASS: editorial audit — 7 draft ayahs, 56 modules, 43 Quran-only research records, all cited references declared and in bounds, 57:27 context corrected, zero approved records.
+PASS: JavaScript adapter reads verse, expanded research, reverse lookup, default approved-only gate, invalid IDs and canonical evidence resolution.
+PASS: inline anchors — Bengali/ASCII/Arabic-Indic numerals, ranges, canonical bounds, duplicate metadata suppression, safe text, host navigation callback and click targets; no reference buttons.
+PASS: Chromium 390px and 1280px — seven verses, all 43 research expansions, cross-ayah lookup, no horizontal overflow or JS errors.
+PASS: staging 390px and 1280px — actual JSON fixture, lazy research fetch, cross-ayah lookup, invalid references, approved-only gate, no JS errors.
+PASS: source audit — 7/7 primary Arabic ayahs and IF translations checked; 30/30 selected spans and source blob hashes matched exactly; 43/43 research records reviewed for Quran-only source policy and reference bounds.
+NOTE: human scholarly/editorial approval remains required. Live Husban integration, production hosting and deployed-reader regression were not run; no live app changes were made.
+NOTE: GitHub target repository husban-org/husban-tadabbur-data does not exist. Repository creation endpoint and authenticated CLI/network access are unavailable in this session; package is ready-to-push.
