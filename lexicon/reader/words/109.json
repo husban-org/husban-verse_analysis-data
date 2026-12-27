@@ -1,0 +1,174 @@
+{
+ "surah": 109,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "اي",
+    "root": "ايي"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "كافر",
+    "root": "كفر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "انتم",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عابد",
+    "root": "عبد"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "انا",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عابد",
+    "root": "عبد"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "لا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "انتم",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عابد",
+    "root": "عبد"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "كم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "دين",
+    "root": "دين"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ي",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "دين",
+    "root": "دين"
+   }
+  ]
+ }
+}

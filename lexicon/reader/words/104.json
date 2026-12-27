@@ -1,0 +1,222 @@
+{
+ "surah": 104,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "ويل",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "همزه",
+    "root": "همز"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "لمزه",
+    "root": "لمز"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الذي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "جمع",
+    "root": "جمع"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "مال",
+    "root": "مول"
+   },
+   {
+    "i": 4,
+    "tag": "V",
+    "lemma": "عدد",
+    "root": "عدد"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "حسب",
+    "root": "حسب"
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "مال",
+    "root": "مول"
+   },
+   {
+    "i": 4,
+    "tag": "V",
+    "lemma": "اخلد",
+    "root": "خلد"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "نبذ",
+    "root": "نبذ"
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "في",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "حطمه",
+    "root": "حطم"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "ادري",
+    "root": "دري"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "حطمه",
+    "root": "حطم"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "نار",
+    "root": "نور"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "الله",
+    "root": "اله"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "موقده",
+    "root": "وقد"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الذي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "طلع",
+    "root": "طلع"
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "علي",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "فؤاد",
+    "root": "فاد"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "علي",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "مؤصده",
+    "root": "وصد"
+   }
+  ],
+  "9": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "في",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "عمد",
+    "root": "عمد"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ممدده",
+    "root": "مدد"
+   }
+  ]
+ }
+}

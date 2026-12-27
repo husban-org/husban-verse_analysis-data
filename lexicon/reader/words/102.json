@@ -1,0 +1,190 @@
+{
+ "surah": 102,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "الهي",
+    "root": "لهو"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "تكاثر",
+    "root": "كثر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "حتي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "زر",
+    "root": "زور"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "مقابر",
+    "root": "قبر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "سوف",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "سوف",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "V",
+    "lemma": "علم",
+    "root": "علم"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "كلا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "لو",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "V",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "علم",
+    "root": "علم"
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "يقين",
+    "root": "يقن"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "راي",
+    "root": "راي"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "جحيم",
+    "root": "جحم"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "راي",
+    "root": "راي"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عين",
+    "root": "عين"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "يقين",
+    "root": "يقن"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ثم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "سال",
+    "root": "سال"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "يوم",
+    "root": "يوم"
+   },
+   {
+    "i": 4,
+    "tag": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "نعيم",
+    "root": "نعم"
+   }
+  ]
+ }
+}

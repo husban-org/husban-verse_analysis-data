@@ -1,0 +1,116 @@
+{
+ "surah": 106,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الاف",
+    "root": "الف"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "قريش",
+    "root": "قرش"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الاف",
+    "root": "الف"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "رحله",
+    "root": "رحل"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "شتاء",
+    "root": "شتو"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "صيف",
+    "root": "صيف"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "عبد",
+    "root": "عبد"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ذا",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "بيت",
+    "root": "بيت"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الذي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "اطعم",
+    "root": "طعم"
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "جوع",
+    "root": "جوع"
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "امن",
+    "root": "امن"
+   },
+   {
+    "i": 6,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 7,
+    "tag": "N",
+    "lemma": "خوف",
+    "root": "خوف"
+   }
+  ]
+ }
+}

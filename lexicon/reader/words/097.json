@@ -1,0 +1,196 @@
+{
+ "surah": 97,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "انزل",
+    "root": "نزل"
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "في",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ليله",
+    "root": "ليل"
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "قدر",
+    "root": "قدر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "ادري",
+    "root": "دري"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ليله",
+    "root": "ليل"
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "قدر",
+    "root": "قدر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "ليله",
+    "root": "ليل"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "قدر",
+    "root": "قدر"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "خير",
+    "root": "خير"
+   },
+   {
+    "i": 4,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "الف",
+    "root": "الف"
+   },
+   {
+    "i": 6,
+    "tag": "N",
+    "lemma": "شهر",
+    "root": "شهر"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "تنزلت",
+    "root": "نزل"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "ملك",
+    "root": "ملك"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "روح",
+    "root": "روح"
+   },
+   {
+    "i": 4,
+    "tag": "P",
+    "lemma": "في",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "اذن",
+    "root": "اذن"
+   },
+   {
+    "i": 6,
+    "tag": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 7,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 8,
+    "tag": "N",
+    "lemma": "كل",
+    "root": "كلل"
+   },
+   {
+    "i": 9,
+    "tag": "N",
+    "lemma": "امر",
+    "root": "امر"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "سلام",
+    "root": "سلم"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "هي",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "P",
+    "lemma": "حتي",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "مطلع",
+    "root": "طلع"
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "فجر",
+    "root": "فجر"
+   }
+  ]
+ }
+}

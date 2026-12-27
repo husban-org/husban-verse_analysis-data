@@ -1,0 +1,154 @@
+{
+ "surah": 113,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "قال",
+    "root": "قول"
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "عذ",
+    "root": "عوذ"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "فلق",
+    "root": "فلق"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "شر",
+    "root": "شرر"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ما",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "V",
+    "lemma": "خلق",
+    "root": "خلق"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "شر",
+    "root": "شرر"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "غاسق",
+    "root": "غسق"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "اذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "وقب",
+    "root": "وقب"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "شر",
+    "root": "شرر"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "نفاثه",
+    "root": "نفث"
+   },
+   {
+    "i": 4,
+    "tag": "P",
+    "lemma": "في",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "N",
+    "lemma": "عقده",
+    "root": "عقد"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "من",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "شر",
+    "root": "شرر"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "حاسد",
+    "root": "حسد"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "اذا",
+    "root": null
+   },
+   {
+    "i": 5,
+    "tag": "V",
+    "lemma": "حسد",
+    "root": "حسد"
+   }
+  ]
+ }
+}

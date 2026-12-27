@@ -1,0 +1,184 @@
+{
+ "surah": 94,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "لم",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "شرح",
+    "root": "شرح"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ك",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "صدر",
+    "root": "صدر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "وضع",
+    "root": "وضع"
+   },
+   {
+    "i": 2,
+    "tag": "P",
+    "lemma": "عن",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "وزر",
+    "root": "وزر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "الذي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "انقض",
+    "root": "نقض"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ظهر",
+    "root": "ظهر"
+   }
+  ],
+  "4": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "رفع",
+    "root": "رفع"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "ك",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "ذكر",
+    "root": "ذكر"
+   }
+  ],
+  "5": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "مع",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عسر",
+    "root": "عسر"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "يسر",
+    "root": "يسر"
+   }
+  ],
+  "6": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "مع",
+    "root": null
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "عسر",
+    "root": "عسر"
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "يسر",
+    "root": "يسر"
+   }
+  ],
+  "7": [
+   {
+    "i": 1,
+    "tag": "N",
+    "lemma": "اذا",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "فرغ",
+    "root": "فرغ"
+   },
+   {
+    "i": 3,
+    "tag": "V",
+    "lemma": "نصبت",
+    "root": "نصب"
+   }
+  ],
+  "8": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "الي",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 3,
+    "tag": "V",
+    "lemma": "يرغب",
+    "root": "رغب"
+   }
+  ]
+ }
+}

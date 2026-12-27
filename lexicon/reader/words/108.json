@@ -1,0 +1,72 @@
+{
+ "surah": 108,
+ "source": "app quran data (g, Q_LEMS, Q_ROOTS, Q_SIGS)",
+ "ayahs": {
+  "1": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "V",
+    "lemma": "اعطي",
+    "root": "عطو"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "كوثر",
+    "root": "كثر"
+   }
+  ],
+  "2": [
+   {
+    "i": 1,
+    "tag": "V",
+    "lemma": "صلي",
+    "root": "صلو"
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "رب",
+    "root": "ربب"
+   },
+   {
+    "i": 3,
+    "tag": "V",
+    "lemma": "انحر",
+    "root": "نحر"
+   }
+  ],
+  "3": [
+   {
+    "i": 1,
+    "tag": "P",
+    "lemma": "ان",
+    "root": null
+   },
+   {
+    "i": 2,
+    "tag": "N",
+    "lemma": "شانئ",
+    "root": "شنا"
+   },
+   {
+    "i": 3,
+    "tag": "N",
+    "lemma": "هو",
+    "root": null
+   },
+   {
+    "i": 4,
+    "tag": "N",
+    "lemma": "ابتر",
+    "root": "بتر"
+   }
+  ]
+ }
+}
