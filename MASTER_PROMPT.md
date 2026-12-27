@@ -22,7 +22,7 @@
 | গবেষণা রেকর্ড | ৪৩টি, সবগুলো `editorial_draft` |
 | শব্দ-অভিধান (lexicon) | ২৯টি token; যাচাই হয়েছে ০টি (Almaany বট-সুরক্ষায় আটকে আছে) |
 | Structural validation | `validate.py` পাস |
-| Source validation | `validate.py <husban-private>` ব্যর্থ, কারণ ১:৭-এর একটি gloss মূল canonical তথ্যের সঙ্গে মেলে না (অংশ ১৪) |
+| Source validation | `validate.py <husban-private>` পাস। ১:৭-এর শব্দার্থ অ্যাপের canonical অনুযায়ী ঠিক করা হয়েছে (অংশ ১৪, ১ নম্বর) |
 | Approval | কোনো কনটেন্ট অনুমোদিত নয়। সব review flag `false` বা `review_required: true` |
 | Publication | কিছুই public নয়। অ্যাপে শুধু localhost বা একই Wi-Fi-র প্রাইভেট IP-তে প্রিভিউ চলে |
 | Git | data repo: `main` শাখায় ৫টি local commit, এখনো push হয়নি। App: `feature/full-analysis` শাখা, local commit, push হয়নি |
@@ -523,7 +523,7 @@ Lifecycle: `not_started` → `generating` → `editorial_draft` → `source_veri
 
 সিদ্ধান্ত না হওয়া পর্যন্ত এগুলো blocker হিসেবে থাকবে। Generator নিজে এগুলো সমাধান করবে না।
 
-1. **১:৭-এর gloss বিরোধ।** Data-র gloss "সেই পথ, যাদের পথ"; canonical `quran/60d0194731042b0b/1.json`-এ "(সেই) পথে"। `validate.py <husban-private>` এখানেই ব্যর্থ। সিদ্ধান্ত দরকার: canonical বদলানো (live data, অনুমতি লাগবে) নাকি একটি ব্যতিক্রম লিখে রাখা।
+1. **১:৭-এর gloss: সমাধান হয়েছে।** `data/surahs/001.json`-এর `صِرَٰطَ` শব্দার্থ এখন অ্যাপের canonical `(সেই) পথে`। M02 ব্যাখ্যা ও lexicon-এর contextual reasoning সেই অনুযায়ী বদলানো হয়েছে; lexicon পূর্ণ অর্থ `সেই পথ, যাদের পথ` রাখে। Canonical ফাইল বদলানো হয়নি।
 2. **Almaany যাচাই।** Cloudflare বট-যাচাই automated access আটকায়। সব lexicon entry `unverified`। সিদ্ধান্ত দরকার: corpus.quran.com-এর অভিধান কি একটি স্পষ্টভাবে আলাদা লেবেলসহ বিকল্প হিসেবে ব্যবহার হবে, নাকি Almaany যাচাই না হওয়া পর্যন্ত unverified থাকবে।
 3. **Lexicon-এর URL।** `data/lexicon/fatiha-1-1-7.json`-এর `dictionary.url` এখনো `/ar/dict/` রূপে। অ্যাপ `/en/` তৈরি করে। Data বদলানো হবে কি না, সিদ্ধান্ত দরকার।
 4. **অপ্রকাশিত commit।** Data repo-র `main`-এ ৫টি commit এবং app repo-র `feature/full-analysis`-এ কয়েকটি commit origin-এ যায়নি। Push-এর অনুমতি দরকার।

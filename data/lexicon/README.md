@@ -61,11 +61,9 @@ values are editorial readings from grammar and context, not Almaany-backed.
 - `صِرَاط` may be read with `س` in some recitations; the spelling here is `ص`.
 - `هَدَى` (form I, used here) is not `أَهْدَى` (form IV).
 
-## Known issue for the surah file owners
+## Word 1:7-1 (`صِرَٰطَ`): resolved
 
-`data/surahs/001.json` gloss for word 1:7-1 (`صِرَٰطَ`) is `(সেই) পথে`. The Arabic is an
-accusative noun in the idafa `صِرَاطَ الَّذِينَ`, so `পথে` (locative) looks like a gloss error;
-the lexicon renders it as `সেই পথ, যাদের পথ`. This file was not edited.
+`data/surahs/001.json` now uses the canonical reader gloss `(সেই) পথে`, the same text the app shows. The lexicon keeps the fuller reading `সেই পথ, যাদের পথ` as the contextual meaning, with the reader gloss stated as the short form in `contextual_reasoning_bn`. The canonical file `quran/60d0194731042b0b/1.json` was not changed.
 
 ## Almaany যাচাইয়ের চেষ্টা (2026-12-27)
 
