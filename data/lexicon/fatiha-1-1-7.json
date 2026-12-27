@@ -1,0 +1,692 @@
+{
+  "schema_version": "1.0",
+  "scope": "surah 1 ayahs 1-7",
+  "status": "editorial_draft",
+  "entries": [
+    {
+      "ref": "1:1",
+      "word_index": 1,
+      "token_ar": "بِسۡمِ",
+      "lemma_ar": "اسم",
+      "root_ar_or_null": "سمو",
+      "pos_bn": "ইসম (বিশেষ্য) + হরফে জার",
+      "morphology_bn": "بِ (হরফে জার, সংযুক্ত) + اسم (পুংলিঙ্গ, একবচন, মাজরূর—শেষে কাসরা); পরের ٱللَّهِ-এর সঙ্গে মুযাফ।",
+      "contextual_meaning_bn": "নামে",
+      "contextual_reasoning_bn": "'বি' এখানে 'নামের দ্বারা/নামে' অর্থ দেয়। আরবি ব্যাকরণে এই বাক্যাংশের সঙ্গে উহ্য ক্রিয়া (যেমন 'আরম্ভ করছি') সম্পর্কিত ধরা হয়; ডেটাসেটের গ্লস 'নামে' এর সঙ্গে মেলে। লেম্মা 'اسم' (নাম), মূল 'سمو' ধরা হয়েছে।",
+      "alternative_meanings_bn": [
+        "দ্বারা/মাধ্যমে",
+        "সাহায্যে"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A7%D8%B3%D9%85/",
+        "lookup_term": "اسم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:1",
+      "word_index": 2,
+      "token_ar": "ٱللَّهِ",
+      "lemma_ar": "الله",
+      "root_ar_or_null": "أله",
+      "pos_bn": "ইসমে আলম (বিশেষ নাম)",
+      "morphology_bn": "ال (নামের অংশ, নির্দিষ্টতা) + لَه মূল; শেষে কাসরা (মাজরূর)। بِ-এর পরে ইযাফাতের দ্বিতীয় অংশ।",
+      "contextual_meaning_bn": "আল্লাহর",
+      "contextual_reasoning_bn": "বি-এর পরে থাকায় মাজরূর (কাসরা)। 'নামের' (اسم) সঙ্গে ইযাফাতে এটি সেই নামের সম্বন্ধ-কারক। ডেটাসেটের গ্লস 'আল্লাহ (র)'-এ '(র)' চিহ্ন সম্বন্ধ-কারক বোঝাচ্ছে, তাই 'আল্লাহর' লেখা হয়েছে।",
+      "alternative_meanings_bn": [
+        "আল্লাহ (নাম হিসেবে)"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A7%D9%84%D9%84%D9%87/",
+        "lookup_term": "الله",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:1",
+      "word_index": 3,
+      "token_ar": "ٱلرَّحۡمَٰنِ",
+      "lemma_ar": "رحمن",
+      "root_ar_or_null": "رحم",
+      "pos_bn": "সিফাত (বিশেষণ), অতিশয়বাচক ওজন 'ফা‘লান'",
+      "morphology_bn": "ال + رَحْمَان (ফা‘লান ওজন) + কাসরা (মাজরূর); ٱللَّهِ-এর সিফাত হিসেবে একই কারকে।",
+      "contextual_meaning_bn": "পরম করুণাময়",
+      "contextual_reasoning_bn": "শব্দটি ٱللَّهِ-এর বিশেষণ হিসেবে আসায় কাসরা পেয়েছে। ফা‘লান ওজন সাধারণত ব্যাপকতা/আধিক্য বোঝায়, তাই 'পরম করুণাময়'। ডেটাসেটের গ্লস মেলে।",
+      "alternative_meanings_bn": [
+        "অত্যধিক করুণাশীল"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B1%D8%AD%D9%85%D9%86/",
+        "lookup_term": "رحمن",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:1",
+      "word_index": 4,
+      "token_ar": "ٱلرَّحِيمِ",
+      "lemma_ar": "رحيم",
+      "root_ar_or_null": "رحم",
+      "pos_bn": "সিফাত (বিশেষণ), 'فَعِيل' ওজন",
+      "morphology_bn": "ال + رَحِيم (فَعِيل ওজন) + কাসরা (মাজরূর); সিফাত হিসেবে ٱللَّهِ-এর সঙ্গে সমন্বিত।",
+      "contextual_meaning_bn": "অসীম দয়ালু",
+      "contextual_reasoning_bn": "'রহমান' ও 'রহীম' একই মূল থেকে কিন্তু ভিন্ন ওজন; ওজনের পার্থক্য থেকে শুধু ব্যাকরণগত প্রকৃতি বোঝা যায়। এদের তুলনামূলক তাৎপর্য নিয়ে আমি ব্যাখ্যা দিচ্ছি না (তাফসির এড়ানো)।",
+      "alternative_meanings_bn": [
+        "দয়াবান",
+        "করুণাশীল"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B1%D8%AD%D9%8A%D9%85/",
+        "lookup_term": "رحيم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:2",
+      "word_index": 1,
+      "token_ar": "ٱلۡحَمۡدُ",
+      "lemma_ar": "حمد",
+      "root_ar_or_null": "حمد",
+      "pos_bn": "ইসম/মাসদার (বিশেষ্য), নির্দিষ্ট",
+      "morphology_bn": "ال + حَمْد (পুংলিঙ্গ, একবচন) + ـُ (মারফূ', বাক্যের উদ্দেশ্য/বিষয়)।",
+      "contextual_meaning_bn": "সকল প্রশংসা",
+      "contextual_reasoning_bn": "বাক্যের শুরুতে নির্দিষ্ট ইসম হওয়ায় মারফূ' (উদ্দেশ্য/বিষয়); খবর (predicate) পরের 'لِلَّهِ'। নির্দিষ্টতার ال-কে ব্যাকরণবিদরা অনেক সময় 'সমগ্রতা' বোঝাতে ধরেন, তাই 'সকল প্রশংসা'। গ্লস 'সকল প্রশংসা' মেলে।",
+      "alternative_meanings_bn": [
+        "প্রশংসা",
+        "স্তুতি"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%AD%D9%85%D8%AF/",
+        "lookup_term": "حمد",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:2",
+      "word_index": 2,
+      "token_ar": "لِلَّهِ",
+      "lemma_ar": "لِ + الله",
+      "root_ar_or_null": null,
+      "pos_bn": "হরফে জার (লাম) + ইসমে আলম",
+      "morphology_bn": "لِ (হরফে জার, সংযুক্ত) + ٱللَّهِ (ইসম, মাজরূর)। 'الله' আলাদা লেম্মা; 'لِ' অব্যয়, মূল নেই।",
+      "contextual_meaning_bn": "আল্লাহরই জন্য",
+      "contextual_reasoning_bn": "লাম এখানে মালিকানা/নির্দিষ্ট অধিকার বা উদ্দেশ্য বোঝায় (এটি ক্রিয়া নয়, তাই মূল নেই)। একই রূপের লাম অন্য কাজেও আসে (যেমন আদেশের লাম), কিন্তু এখানে হরফে জার। গ্লস 'আল্লাহ্‌রই জন্য' মেলে।",
+      "alternative_meanings_bn": [
+        "আল্লাহর প্রতি",
+        "আল্লাহর উদ্দেশ্যে"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%84/",
+        "lookup_term": "ل",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:2",
+      "word_index": 3,
+      "token_ar": "رَبِّ",
+      "lemma_ar": "رب",
+      "root_ar_or_null": "ربب",
+      "pos_bn": "ইসম (বিশেষ্য), মুযাফ",
+      "morphology_bn": "رَبّ (শাদ্দাহযুক্ত) + কাসরা (মাজরূর); পরের ٱلۡعَٰلَمِينَ-এর মুযাফ।",
+      "contextual_meaning_bn": "প্রতিপালক (রব)",
+      "contextual_reasoning_bn": "পরের 'আলামীন' শব্দের সঙ্গে ইযাফাত হয়ে 'জগতসমূহের প্রতিপালক' অর্থ দেয়। গ্লস 'রব'; বাংলায় 'প্রতিপালক' ব্যবহার করা হয়েছে।",
+      "alternative_meanings_bn": [
+        "মালিক ও পরিচালক",
+        "প্রভু"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B1%D8%A8/",
+        "lookup_term": "رب",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:2",
+      "word_index": 4,
+      "token_ar": "ٱلۡعَٰلَمِينَ",
+      "lemma_ar": "عالم",
+      "root_ar_or_null": "علم",
+      "pos_bn": "ইসম (বিশেষ্য, বহুবচন, সালিম পুংলিঙ্গ)",
+      "morphology_bn": "ال + عَالَم (বহুবচন) + ـينَ (জমা মুযাককার সালিম, মাজরূর রূপ); رَبّ-এর মুযাফ-ইলাইহি।",
+      "contextual_meaning_bn": "সারা জগতের",
+      "contextual_reasoning_bn": "'লাম' ফাতহাযুক্ত (عَالَم) = 'জগত/সৃষ্টিজগত'। কাসরাযুক্ত 'عَالِم' (জ্ঞানী) হলে আলাদা লেম্মা হতো; এখানে সে রূপ নয়। জমা রূপের কারণে ـينَ। গ্লস 'সারা জগতের' মেলে।",
+      "alternative_meanings_bn": [
+        "জগৎসমূহের",
+        "সৃষ্টিজগৎ"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B9%D8%A7%D9%84%D9%85/",
+        "lookup_term": "عالم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:3",
+      "word_index": 1,
+      "token_ar": "ٱلرَّحۡمَٰنِ",
+      "lemma_ar": "رحمن",
+      "root_ar_or_null": "رحم",
+      "pos_bn": "সিফাত (বিশেষণ), অতিশয়বাচক ওজন 'ফা‘লান'",
+      "morphology_bn": "ال + رَحْمَان (ফা‘লান ওজন) + কাসরা (মাজরূর); পূর্ববর্তী 'রব/আল্লাহ'-এর বিশেষণ বা বদল হিসেবে।",
+      "contextual_meaning_bn": "অশেষ করুণাময়",
+      "contextual_reasoning_bn": "১:২-এর 'রব' (মাজরূর) শব্দের বিশেষণ/বদল হিসেবে কাসরা। একই লেম্মা 1:1-এও আছে, কিন্তু এখানে ব্যাকরণগত অবস্থান ভিন্ন। গ্লস 'অশেষ করুণাময়' মেলে।",
+      "alternative_meanings_bn": [
+        "অসীম করুণাময়"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B1%D8%AD%D9%85%D9%86/",
+        "lookup_term": "رحمن",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:3",
+      "word_index": 2,
+      "token_ar": "ٱلرَّحِيمِ",
+      "lemma_ar": "رحيم",
+      "root_ar_or_null": "رحم",
+      "pos_bn": "সিফাত (বিশেষণ), 'فَعِيل' ওজন",
+      "morphology_bn": "ال + رَحِيم + কাসরা (মাজরূর); ১:৩-এর প্রথম শব্দের সঙ্গে সিফাত-সম্পর্কে।",
+      "contextual_meaning_bn": "পরম দয়ালু",
+      "contextual_reasoning_bn": "একই লেম্মা 1:1-এও আছে; এখানে 'রহমান'-এর পরে সিফাত হিসেবে এসেছে। গ্লস 'পরম দয়ালু' মেলে।",
+      "alternative_meanings_bn": [
+        "দয়াবান"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B1%D8%AD%D9%8A%D9%85/",
+        "lookup_term": "رحيم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:4",
+      "word_index": 1,
+      "token_ar": "مَٰلِكِ",
+      "lemma_ar": "مالك",
+      "root_ar_or_null": "ملك",
+      "pos_bn": "ইসমে ফায়েল (কর্তৃবাচক বিশেষ্য/বিশেষণ), মুযাফ",
+      "morphology_bn": "مَالِك (ফা‘ইল ওজন, আলিফসহ) + কাসরা (মাজরূর); পরের يَوۡمِ-এর সঙ্গে মুযাফ।",
+      "contextual_meaning_bn": "অধিপতি",
+      "contextual_reasoning_bn": "'মালিক' (স্বত্বাধিকারী/অধিপতি) অর্থে; পুরো ইযাফাত পূর্ববর্তী বিশেষণ-সম্পর্কে মাজরূর। প্রচলিত পাঠে مَالِكِ (আলিফসহ) আছে। কিছু কিরাআতে مَلِكِ (বাদশাহ/অধিপতি) পড়া হয়—এটি আমি যাচাই করিনি, শুধু উল্লেখ করছি।",
+      "alternative_meanings_bn": [
+        "স্বত্বাধিকারী",
+        "শাসক"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%85%D8%A7%D9%84%D9%83/",
+        "lookup_term": "مالك",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:4",
+      "word_index": 2,
+      "token_ar": "يَوۡمِ",
+      "lemma_ar": "يوم",
+      "root_ar_or_null": "يوم",
+      "pos_bn": "ইসম (বিশেষ্য), মুযাফ",
+      "morphology_bn": "يَوْم (পুংলিঙ্গ, একবচন) + কাসরা (মাজরূর); مَالِكِ-এর মুযাফ-ইলাইহি।",
+      "contextual_meaning_bn": "দিনের",
+      "contextual_reasoning_bn": "'يَوْمِ ٱلدِّينِ' একটি ইযাফাত-বাক্যাংশ। গ্লস 'দিনের' মিলে যায়।",
+      "alternative_meanings_bn": [
+        "সময়/কালপর্ব"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%8A%D9%88%D9%85/",
+        "lookup_term": "يوم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:4",
+      "word_index": 3,
+      "token_ar": "ٱلدِّينِ",
+      "lemma_ar": "دين",
+      "root_ar_or_null": "دين",
+      "pos_bn": "ইসম (বিশেষ্য), নির্দিষ্ট, মুযাফ-ইলাইহি",
+      "morphology_bn": "ال + دِين (কাসরা দাল) + কাসরা (মাজরূর); يَوْمِ-এর মুযাফ-ইলাইহি।",
+      "contextual_meaning_bn": "বিচারের (প্রতিদানের)",
+      "contextual_reasoning_bn": "'يَوْمِ الدِّينِ' বাক্যাংশে 'দীন' শব্দটি 'প্রতিদান/বিচার' অর্থে বোঝা যায়, যা ইযাফাতের পূর্বাংশ (যাওম) থেকে উঠে আসে। অভিধান দিয়ে যাচাই হয়নি; এটি ব্যাকরণ-প্রসঙ্গভিত্তিক বিবেচনা। গ্লস 'বিচারের' ব্যবহার করা হয়েছে।",
+      "alternative_meanings_bn": [
+        "ধর্ম/জীবনবিধান",
+        "প্রতিদান"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%AF%D9%8A%D9%86/",
+        "lookup_term": "دين",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:5",
+      "word_index": 1,
+      "token_ar": "إِيَّاكَ",
+      "lemma_ar": "إيّاك",
+      "root_ar_or_null": null,
+      "pos_bn": "স্বতন্ত্র সর্বনাম (কর্মকারক/নাসব)",
+      "morphology_bn": "إيّا (স্বতন্ত্র সর্বনামের মূল) + كَ (দ্বিতীয় পুরুষ, পুংলিঙ্গ, একবচন)।",
+      "contextual_meaning_bn": "শুধু আপনাকেই",
+      "contextual_reasoning_bn": "কর্ম সাধারণত ক্রিয়ার পরে আসে; এখানে আগে এসেছে (تقديم المفعول)। আরবি ব্যাকরণে এই গঠন সীমাবদ্ধতা (হাসর) বোঝাতে ব্যবহৃত হয়। গ্লস 'আপনারই শুধু' মেলে।",
+      "alternative_meanings_bn": [
+        "কেবল আপনাকে"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A5%D9%8A%D8%A7%D9%83/",
+        "lookup_term": "إياك",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:5",
+      "word_index": 2,
+      "token_ar": "نَعۡبُدُ",
+      "lemma_ar": "عبد",
+      "root_ar_or_null": "عبد",
+      "pos_bn": "ফি‘ল মুযারি‘ (বর্তমান/ভবিষ্যৎ ক্রিয়া), উত্তম পুরুষ বহুবচন",
+      "morphology_bn": "نَ (উত্তম পুরুষ বহুবচন, 'আমরা') + عْبُدُ (মারফূ', শেষে ডামা)।",
+      "contextual_meaning_bn": "আমরা ইবাদত করি",
+      "contextual_reasoning_bn": "ن-উপসর্গ 'আমরা/নাহনু' বোঝায়। 'عبد' মূল থেকে 'দাসত্ব/ইবাদত'। গ্লস 'আমরা ইবাদত করি' মেলে। ইবাদতের তাফসির এখানে দিচ্ছি না।",
+      "alternative_meanings_bn": [
+        "আমরা দাসত্ব করি",
+        "আমরা আনুগত্য করি"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B9%D8%A8%D8%AF/",
+        "lookup_term": "عبد",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:5",
+      "word_index": 3,
+      "token_ar": "وَإِيَّاكَ",
+      "lemma_ar": "إيّاك",
+      "root_ar_or_null": null,
+      "pos_bn": "হরফে আতফ + স্বতন্ত্র সর্বনাম (কর্মকারক/নাসব)",
+      "morphology_bn": "وَ (হরফে আতফ, 'এবং') + إيّا (সর্বনামের মূল) + كَ (দ্বিতীয় পুরুষ, পুংলিঙ্গ, একবচন)।",
+      "contextual_meaning_bn": "এবং শুধু আপনাকেই",
+      "contextual_reasoning_bn": "পূর্ববর্তী 'إياك'-এর পুনরাবৃত্তি; وَ দিয়ে দ্বিতীয় ক্রিয়ার কর্মকে যুক্ত করা হয়েছে, তাই একই সীমাবদ্ধতা আসে। গ্লস 'এবং আপনারই (কাছে শুধু)' মেলে।",
+      "alternative_meanings_bn": [
+        "আর কেবল আপনার কাছেই"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A5%D9%8A%D8%A7%D9%83/",
+        "lookup_term": "إياك",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:5",
+      "word_index": 4,
+      "token_ar": "نَسۡتَعِينُ",
+      "lemma_ar": "استعان",
+      "root_ar_or_null": "عون",
+      "pos_bn": "ফি‘ল মুযারি‘, উত্তম পুরুষ বহুবচন, দশম বাব (اِسْتَفْعَلَ)",
+      "morphology_bn": "نَ (উত্তম পুরুষ বহুবচন) + سْتَعِينُ (দশম বাবের মুযারি‘, মারফূ', ডামা)।",
+      "contextual_meaning_bn": "আমরা সাহায্য চাই",
+      "contextual_reasoning_bn": "দশম বাব সাধারণত 'চাওয়া/প্রার্থনা' অর্থ দেয়; মূল ع و ن (সাহায্য)। পূর্বের 'إياك' কর্মের কারণে 'শুধু আপনার কাছেই' অর্থ পরিষ্কার। গ্লস মেলে।",
+      "alternative_meanings_bn": [
+        "সহায়তা প্রার্থনা করি"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D9%86/",
+        "lookup_term": "استعان",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:6",
+      "word_index": 1,
+      "token_ar": "ٱهۡدِنَا",
+      "lemma_ar": "هدى",
+      "root_ar_or_null": "هدي",
+      "pos_bn": "ফি‘ল আমর (আদেশ), দ্বিতীয় পুরুষ একবচন",
+      "morphology_bn": "ٱ (আলিফে ওসল, শুরুতে) + هْدِ (আদেশের রূপ) + نَا (উত্তম পুরুষ বহুবচন, কর্ম; 'আমাদের/আমাদেরকে')।",
+      "contextual_meaning_bn": "আমাদের দেখান (পরিচালিত করুন)",
+      "contextual_reasoning_bn": "আদেশ রূপ এখানে প্রার্থনার অর্থে; কর্ম 'نَا' এবং পরের 'ٱلصِّرَٰطَ' বাক্যটি পূর্ণ করে। গ্লস 'আমাদেরকে দেখান' মেলে। ভিন্ন ক্রিয়া 'أهدى' (চতুর্থ বাব) আলাদা লেম্মা; এখানে প্রথম বাব।",
+      "alternative_meanings_bn": [
+        "আমাদের হেদায়াত করুন",
+        "আমাদের সঠিক পথে চালান"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%87%D8%AF%D9%89/",
+        "lookup_term": "هدى",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:6",
+      "word_index": 2,
+      "token_ar": "ٱلصِّرَٰطَ",
+      "lemma_ar": "صراط",
+      "root_ar_or_null": "صرط",
+      "pos_bn": "ইসম (বিশেষ্য, নির্দিষ্ট), মাফ‘উল বিহি",
+      "morphology_bn": "ال + صِرَاط (পুংলিঙ্গ) + ـَ (মানসূব, কর্মকারক)।",
+      "contextual_meaning_bn": "পথ",
+      "contextual_reasoning_bn": "'اهدنا' ক্রিয়ার কর্ম হওয়ায় মানসূব (ফাতহা)। পরের বিশেষণ 'ٱلۡمُسۡتَقِيمَ' (সরল) থেকে 'সরল পথ' অর্থ। কিছু কিরাআতে س (সীন) দিয়ে পড়া হয়—এটি উল্লেখ করা হলো, কোন কিরাআত সেটি যাচাই করা হয়নি।",
+      "alternative_meanings_bn": [
+        "রাস্তা",
+        "জীবনের সঠিক পথ"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B5%D8%B1%D8%A7%D8%B7/",
+        "lookup_term": "صراط",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:6",
+      "word_index": 3,
+      "token_ar": "ٱلۡمُسۡتَقِيمَ",
+      "lemma_ar": "مستقيم",
+      "root_ar_or_null": "قوم",
+      "pos_bn": "ইসমে ফায়েল (ইস্তিফ‘আল বাবের কর্তৃবাচক বিশেষণ)",
+      "morphology_bn": "ال + مُسْتَقِيم (দশম বাব, কর্তৃবাচক) + ـَ (মানসূব; সিফাত হিসেবে ٱلصِّرَٰطَ-এর সঙ্গে সমন্বিত)।",
+      "contextual_meaning_bn": "সরল, সঠিক",
+      "contextual_reasoning_bn": "'الصراط'-এর সিফাত হওয়ায় একই কারক (মানসূব) ও নির্দিষ্টতা। মূল ق و م থেকে 'স্থির/সোজা' ধারণা। গ্লস 'সরল সঠিক' মেলে।",
+      "alternative_meanings_bn": [
+        "সোজা",
+        "সুদৃঢ়"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%85%D8%B3%D8%AA%D9%82%D9%8A%D9%85/",
+        "lookup_term": "مستقيم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 1,
+      "token_ar": "صِرَٰطَ",
+      "lemma_ar": "صراط",
+      "root_ar_or_null": "صرط",
+      "pos_bn": "ইসম (বিশেষ্য), মুযাফ (বদল/বয়ানের প্রসঙ্গে)",
+      "morphology_bn": "صِرَاطَ (মুযাফ, মানসূব) + الَّذِينَ (মুযাফ-ইলাইহি)।",
+      "contextual_meaning_bn": "সেই পথ, যাদের পথ",
+      "contextual_reasoning_bn": "১:৬-এর 'সরল পথ'-এর পুনর্বিবৃতি/ব্যাখ্যা হিসেবে এখানে 'صراط الذين' ইযাফাত। মানসূব (ফাতহা) ও 'الذين' তার মুযাফ-ইলাইহি। ডেটাসেটের গ্লস '(সেই) পথে' আক্ষরিক নয়—আরবিতে এটি 'পথের' অর্থে ইযাফাতের প্রথম অংশ, 'পথে' (সম্বন্ধ/স্থান) নয়। এই গ্লস সংশোধনযোগ্য মনে হচ্ছে।",
+      "alternative_meanings_bn": [
+        "পথ—যাদের"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B5%D8%B1%D8%A7%D8%B7/",
+        "lookup_term": "صراط",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 2,
+      "token_ar": "ٱلَّذِينَ",
+      "lemma_ar": "الذي",
+      "root_ar_or_null": null,
+      "pos_bn": "ইসমে মাওসূল (বহুবচন, পুংলিঙ্গ)",
+      "morphology_bn": "ال + ذِ + ينَ (বহুবচন রূপ); মাবনী (অপরিবর্তনীয়)।",
+      "contextual_meaning_bn": "যাদের",
+      "contextual_reasoning_bn": "সম্পর্কসূচক বাক্য শুরু করে ('যাদের উপর আপনি অনুগ্রহ করেছেন')। কারক-পরিবর্তন হয় না। অভিধান-লেম্মা একবচন 'الذي' ধরা হয়েছে।",
+      "alternative_meanings_bn": [
+        "যারা",
+        "যাদেরকে"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A7%D9%84%D8%B0%D9%8A/",
+        "lookup_term": "الذي",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 3,
+      "token_ar": "أَنۡعَمۡتَ",
+      "lemma_ar": "أنعم",
+      "root_ar_or_null": "نعم",
+      "pos_bn": "ফি‘ল মাযী (অতীত), চতুর্থ বাব (إِفْعَالَ)",
+      "morphology_bn": "أَنْعَمَ (মাযী) + ـْتَ (দ্বিতীয় পুরুষ, পুংলিঙ্গ, একবচন কর্তা 'আপনি')।",
+      "contextual_meaning_bn": "আপনি অনুগ্রহ দান করেছেন",
+      "contextual_reasoning_bn": "চতুর্থ বাবের মাযী; কর্তা 'আপনি' (দ্বিতীয় পুরুষ)। 'ইসমে মাওসূল'-এর সম্পর্কসূচক বাক্যের ক্রিয়া। মূল ن ع م (অনুগ্রহ/নিয়ামত)। গ্লস 'আপনি অনুগ্রহ দান করেছেন' মেলে।",
+      "alternative_meanings_bn": [
+        "নিয়ামত দান করেছেন",
+        "অনুগ্রহ করেছেন"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%A3%D9%86%D8%B9%D9%85/",
+        "lookup_term": "أنعم",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 4,
+      "token_ar": "عَلَيۡهِمۡ",
+      "lemma_ar": "على",
+      "root_ar_or_null": null,
+      "pos_bn": "হরফে জার + সর্বনাম (সংযুক্ত)",
+      "morphology_bn": "عَلَى (হরফে জার) + هِمْ (তৃতীয় পুরুষ, পুংলিঙ্গ, বহুবচন; 'তাদের')।",
+      "contextual_meaning_bn": "তাদের উপর",
+      "contextual_reasoning_bn": "'عَلَى' 'উপরে' বোঝায়, এর সঙ্গে 'هِمْ' 'তাদের' বোঝায়। গ্লস 'তাদের উপর' মেলে; ক্রিয়া 'أنعم' এর সঙ্গে সম্পর্কিত।",
+      "alternative_meanings_bn": [
+        "তাদের প্রতি"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B9%D9%84%D9%89/",
+        "lookup_term": "على",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 5,
+      "token_ar": "غَيۡرِ",
+      "lemma_ar": "غير",
+      "root_ar_or_null": "غير",
+      "pos_bn": "ইসম (বিশেষ্য), মুযাফ ('ছাড়া/ব্যতীত' অর্থে)",
+      "morphology_bn": "غَيْرِ (ইসম, মুযাফ, মাজরূর, কাসরা); পরের ٱلۡمَغۡضُوبِ-এর সঙ্গে মুযাফ।",
+      "contextual_meaning_bn": "নয় (ছাড়া অন্য)",
+      "contextual_reasoning_bn": "মুযাফ হওয়ায় মাজরূর। অর্থ 'অন্য/ছাড়া'; 'অভিশপ্তদের নয়' বোঝায়। এই শব্দটি অন্য প্রসঙ্গে 'না' অর্থেও আসে, কিন্তু এখানে ইসম। গ্লস 'নয় (পথ)' মেলে।",
+      "alternative_meanings_bn": [
+        "ব্যতীত",
+        "ছাড়া"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%BA%D9%8A%D8%B1/",
+        "lookup_term": "غير",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 6,
+      "token_ar": "ٱلۡمَغۡضُوبِ",
+      "lemma_ar": "مغضوب",
+      "root_ar_or_null": "غضب",
+      "pos_bn": "ইসমে মাফ‘উল (কর্মবাচক বিশেষণ/বিশেষ্য)",
+      "morphology_bn": "ال + مَغْضُوب (কর্মবাচক) + ـِ (মাজরূর; غَيْرِ-এর মুযাফ-ইলাইহি)।",
+      "contextual_meaning_bn": "অভিশপ্তদের (ক্রোধ পতিতদের)",
+      "contextual_reasoning_bn": "কর্মবাচক রূপ: 'যার উপর রাগ/ক্রোধ পড়েছে'। গ্লস 'অভিশপ্তদের' ব্যবহার করা হয়েছে; 'ক্রোধ' ধারণাটি মূল থেকে। অভিধানে যাচাই হয়নি।",
+      "alternative_meanings_bn": [
+        "যার উপর ক্রোধ আপতিত",
+        "অভিশপ্ত"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%85%D8%BA%D8%B6%D9%88%D8%A8/",
+        "lookup_term": "مغضوب",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 7,
+      "token_ar": "عَلَيۡهِمۡ",
+      "lemma_ar": "على",
+      "root_ar_or_null": null,
+      "pos_bn": "হরফে জার + সর্বনাম (সংযুক্ত)",
+      "morphology_bn": "عَلَى (হরফে জার) + هِمْ (তৃতীয় পুরুষ, পুংলিঙ্গ, বহুবচন; 'তাদের')।",
+      "contextual_meaning_bn": "তাদের উপর (যাদের উপর ক্রোধ)",
+      "contextual_reasoning_bn": "'المغضوب' এর সঙ্গে যুক্ত হয়ে 'যার উপর রাগ পড়েছে' অর্থ দেয়; এখানে 'উপর' প্রকাশ করে। গ্লস 'যাদের উপর (গজব পরেছে)' মেলে।",
+      "alternative_meanings_bn": [
+        "তাদের প্রতি"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B9%D9%84%D9%89/",
+        "lookup_term": "على",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 8,
+      "token_ar": "وَلَا",
+      "lemma_ar": "لا",
+      "root_ar_or_null": null,
+      "pos_bn": "হরফে আতফ + হরফে নাফি (নেতিবাচক অব্যয়)",
+      "morphology_bn": "وَ (হরফে আতফ, 'এবং') + لَا (নেতিবাচক অব্যয়)।",
+      "contextual_meaning_bn": "এবং না / আর নয়",
+      "contextual_reasoning_bn": "'لا' পূর্বের 'غير'-এর নেতির ধারাবাহিকতায় পরের শব্দকে যুক্ত করে। ক্রিয়া নেই, তাই মূল নেই। গ্লস 'এবং না' মেলে।",
+      "alternative_meanings_bn": [
+        "আর নয়",
+        "না"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D9%84%D8%A7/",
+        "lookup_term": "لا",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    },
+    {
+      "ref": "1:7",
+      "word_index": 9,
+      "token_ar": "ٱلضَّآلِّينَ",
+      "lemma_ar": "ضال",
+      "root_ar_or_null": "ضلل",
+      "pos_bn": "ইসমে ফায়েল (কর্তৃবাচক), বহুবচন, পুংলিঙ্গ",
+      "morphology_bn": "ال + ضَالّ (শাদ্দাহযুক্ত) + ـِينَ (বহুবচন, মাজরূর/মানসূব রূপ)।",
+      "contextual_meaning_bn": "পথভ্রষ্টদের",
+      "contextual_reasoning_bn": "'المغضوب'-এর সঙ্গে 'لا' দিয়ে যুক্ত (عطف), তাই একই কারক (মাজরূর) নিয়েছে। মূল ض ل ل থেকে 'পথ হারানো'। গ্লস 'পথভ্রষ্টদের' মেলে।",
+      "alternative_meanings_bn": [
+        "পথহারা",
+        "বিপথগামী"
+      ],
+      "dictionary": {
+        "name": "Almaany",
+        "url": "https://www.almaany.com/ar/dict/ar-en/%D8%B6%D8%A7%D9%84/",
+        "lookup_term": "ضال",
+        "verification_status": "unverified",
+        "verified_senses_bn": [],
+        "checked_at": "2026-12-27",
+        "verification_note": "webfetch: 'Unable to fetch' (এই URL-এ পড়া যায়নি; পুনরায় চেষ্টাতেও একই ফল; almaany.com হোমপেজও আনা যায়নি; শেল থেকে curl-এ HTTP 403 এসেছে)"
+      }
+    }
+  ]
+}
