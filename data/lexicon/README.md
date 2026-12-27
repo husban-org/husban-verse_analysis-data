@@ -66,3 +66,10 @@ values are editorial readings from grammar and context, not Almaany-backed.
 `data/surahs/001.json` gloss for word 1:7-1 (`صِرَٰطَ`) is `(সেই) পথে`. The Arabic is an
 accusative noun in the idafa `صِرَاطَ الَّذِينَ`, so `পথে` (locative) looks like a gloss error;
 the lexicon renders it as `সেই পথ, যাদের পথ`. This file was not edited.
+
+## Almaany যাচাইয়ের চেষ্টা (2026-12-27)
+
+- webfetch ও curl: `almaany.com` থেকে HTTP 403 এসেছে।
+- ব্রাউজার (playwright): একটি এন্ট্রি (`দীন`) খোলার চেষ্টায় Cloudflare-এর bot-verification পাতা এসেছে ("Performing security verification")।
+- এই বাধা এড়ানোর কোনো চেষ্টা করা হয়নি। অতএব কোনো এন্ট্রি `verified` হয়নি; সব ২৯টি এখনো `unverified`।
+- robots.txt: `almaany.com` `Allow: /`, তবে `ai-train=no`। এই ডেটাসেট কোনো AI মডেল প্রশিক্ষণে ব্যবহৃত হয় না।
